@@ -5,7 +5,7 @@
 **Daily Tracking of LLM Agent Security Papers on arXiv**
 
 [![Auto Update](https://github.com/NY1024/AgentSafety-Papers/actions/workflows/daily-update.yml/badge.svg)](https://github.com/NY1024/AgentSafety-Papers/actions/workflows/daily-update.yml)
-[![Papers](https://img.shields.io/badge/Papers-43390-blue)](#)
+[![Papers](https://img.shields.io/badge/Papers-43440-blue)](#)
 [![License](https://img.shields.io/badge/License-MIT-green)](#)
 
 </div>
@@ -18,9 +18,9 @@
 
 *Automatically tracking the latest LLM Agent security papers on arXiv, updated daily with keyword-based classification.*
 
-**最近更新 / Last Updated**: 2026-12-23 04:30 ｜ **论文总数 / Total Papers**: 43390（近 30 天 / Recent 30 days: 5070）
+**最近更新 / Last Updated**: 2026-12-23 12:59 ｜ **论文总数 / Total Papers**: 43440（近 30 天 / Recent 30 days: 5120）
 
-🌐 **[GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)** — 查看全部 43390 篇论文（含摘要、分类筛选、搜索）/ View all 43390 papers with abstracts, filters & search
+🌐 **[GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)** — 查看全部 43440 篇论文（含摘要、分类筛选、搜索）/ View all 43440 papers with abstracts, filters & search
 
 ## 📑 分类导航 / Category Navigation
 
@@ -28,31 +28,31 @@
 - **[prompt-injection](#-prompt-injection)** — 提示注入攻击 / Prompt Injection Attacks — 777
 - **[memory-poisoning](#-memory-poisoning)** — 记忆投毒与篡改 / Memory Poisoning & Tampering — 62
 - **[tool-use-attack](#-tool-use-attack)** — 工具使用攻击 / Tool-Use Attacks — 195
-- **[backdoor](#-backdoor)** — 后门与投毒攻击 / Backdoor & Poisoning Attacks — 615
-- **[adversarial-attack](#-adversarial-attack)** — 对抗攻击 / Adversarial Attacks — 714
-- **[privacy-leakage](#-privacy-leakage)** — 隐私泄露 / Privacy Leakage — 4919
+- **[backdoor](#-backdoor)** — 后门与投毒攻击 / Backdoor & Poisoning Attacks — 616
+- **[adversarial-attack](#-adversarial-attack)** — 对抗攻击 / Adversarial Attacks — 715
+- **[privacy-leakage](#-privacy-leakage)** — 隐私泄露 / Privacy Leakage — 4923
 - **[steganography](#-steganography)** — 隐写与隐蔽通信 / Steganography & Covert Communication — 108
-- **[misuse](#-misuse)** — 滥用与误用 / Misuse & Abuse — 1485
-- **[red-teaming](#-red-teaming)** — 红队测试 / Red Teaming — 169
-- **[vulnerability](#-vulnerability)** — 漏洞与攻击面 / Vulnerabilities & Attack Surfaces — 4597
-- **[defense](#-defense)** — 防御与防护方法 / Defense & Protection Methods — 4661
-- **[alignment](#-alignment)** — 对齐与安全约束 / Alignment & Safety Constraints — 4308
-- **[robustness](#-robustness)** — 鲁棒性与可靠性 / Robustness & Reliability — 4711
-- **[watermark](#-watermark)** — 水印与溯源 / Watermarking & Provenance — 961
-- **[unlearning](#-unlearning)** — 机器遗忘 / Machine Unlearning — 150
+- **[misuse](#-misuse)** — 滥用与误用 / Misuse & Abuse — 1486
+- **[red-teaming](#-red-teaming)** — 红队测试 / Red Teaming — 170
+- **[vulnerability](#-vulnerability)** — 漏洞与攻击面 / Vulnerabilities & Attack Surfaces — 4600
+- **[defense](#-defense)** — 防御与防护方法 / Defense & Protection Methods — 4666
+- **[alignment](#-alignment)** — 对齐与安全约束 / Alignment & Safety Constraints — 4315
+- **[robustness](#-robustness)** — 鲁棒性与可靠性 / Robustness & Reliability — 4718
+- **[watermark](#-watermark)** — 水印与溯源 / Watermarking & Provenance — 964
+- **[unlearning](#-unlearning)** — 机器遗忘 / Machine Unlearning — 151
 - **[agent-safety](#-agent-safety)** — Agent 安全框架 / Agent Safety Frameworks — 72
 - **[benchmark](#-benchmark)** — 安全评测与基准 / Safety Benchmarks & Evaluation — 84
 - **[survey](#-survey)** — 综述与系统化 / Surveys & Systematization — 526
-- **[other](#-other)** — 其他安全相关 / Other Security-Related — 13496
+- **[other](#-other)** — 其他安全相关 / Other Security-Related — 13512
 
 ## 📄 近期论文 / Recent Papers (Last 30 Days)
 
-> 仅展示最近 30 天中最新的 500 篇论文（含日期、作者、摘要）。近 30 天共 5070 篇，完整 43390 篇论文列表请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
+> 仅展示最近 30 天中最新的 500 篇论文（含日期、作者、摘要）。近 30 天共 5120 篇，完整 43440 篇论文列表请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
 
-> Showing the latest 500 of 5070 papers from the last 30 days (with date, authors & abstract). For the full list of 43390 papers, visit [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
+> Showing the latest 500 of 5120 papers from the last 30 days (with date, authors & abstract). For the full list of 43440 papers, visit [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
 
 ### 📂 jailbreak
-*越狱攻击 / Jailbreak Attacks* — 3 papers
+*越狱攻击 / Jailbreak Attacks* — 2 papers
 
 - **2026-12-22** — Mingxu Zhang, Ying Sun, Dazhong Shen et al. — [RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models](http://arxiv.org/abs/2612.36331v1)
   <details><summary>📄 Abstract</summary>
@@ -62,11 +62,6 @@
 - **2026-12-21** — Yiming Sun, Chunyu Hong, Mi Zhang — [BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](http://arxiv.org/abs/2612.34327v1)
   <details><summary>📄 Abstract</summary>
   Phone-use agents operate mobile apps through native GUIs, giving them access to functions that social platforms rarely expose through public APIs, such as reporting. Abuse of these functions relies heavily on human labor, and phone-use agents could substantially reduce its cost. Yet existing benchmarks rely on mock apps that offer limited support for abuse relevant functions, and they cover only a narrow range of real-world abuse scenarios. In this work, we take a pioneering step toward systemat...
-  </details>
-
-- **2026-12-20** — Wei Zhai, Xiang Liu, Ziwei Li et al. — [PORT: Plug-In Capability Transfer Across Model Families](http://arxiv.org/abs/2612.32946v1)
-  <details><summary>📄 Abstract</summary>
-  Can a capability learned by one language model be transferred to a different model family and used there without retraining? Cross-family transfer typically requires retraining the target model, constructing a separate converter for each pair of models, or relying on a shared output space. We present PORT, which packages a capability as a self-contained, plug-in module rather than as behavior fused into a host model. Built once, the module produces predictions directly in a frozen target model's...
   </details>
 
 
@@ -120,21 +115,21 @@
 
 
 ### 📂 tool-use-attack
-*工具使用攻击 / Tool-Use Attacks* — 2 papers
+*工具使用攻击 / Tool-Use Attacks* — 1 papers
 
 - **2026-12-22** — Mingxuan Liu, Pengfei Cao, Zhuoran Jin et al. — [Know-Surgery: An Agent-Ready Workbench for Knowledge Injection, Editing, and Unlearning in LLMs and VLMs](http://arxiv.org/abs/2612.36849v1)
   <details><summary>📄 Abstract</summary>
   Deployed large language models (LLMs) and vision-language models (VLMs) require continual and controllable knowledge updates to incorporate new information, correct outdated associations, and reduce the influence of sensitive data. Yet existing toolkits primarily address individual operations, requiring repeated adaptation across tasks, models, and datasets. We present Know-Surgery, an agent-ready workbench that unifies knowledge injection, editing, and unlearning, supporting factual, event, pro...
   </details>
 
-- **2026-12-20** — Mahesh Kumar, Vishal Sanghani, Gyanendar Manohar — [Security Challenges and Malicious Skills in AI Agent Ecosystems](http://arxiv.org/abs/2612.32876v1)
-  <details><summary>📄 Abstract</summary>
-  Agent skills---natural-language instruction packages that extend large language model agents---execute with the full privileges of the invoking agent and are distributed through open marketplaces. The security response has been imported from software supply-chain practice: signing, content hashing, provenance attestation, and pre-publication scanning. We argue that this response rests on an assumption agent skills systematically violate. Each of these controls binds trust to a \emph{fixed artifa...
-  </details>
-
 
 ### 📂 backdoor
 *后门与投毒攻击 / Backdoor & Poisoning Attacks* — 5 papers
+
+- **2026-12-22** — Mohaiminul Al Nahian, Adnan Siraj Rakin — [Defeating the Backdoor-Defense Playbook: Can an LLM Weave an Unremovable Weight-Space Backdoor?](http://arxiv.org/abs/2612.37432v1)
+  <details><summary>📄 Abstract</summary>
+  Weight-space programming (WSP), in which an LLM reads and rewrites another network's parameters directly with no gradients or training data, is a powerful and rapidly growing capability. It is also inherently dual-use: the same reasoning capability that enables model repair and improvement can also be exploited by adversaries. Previous work shows that large frontier LLMs can implant backdoors, but they typically do not account for post-hoc defenses those backdoored models may encounter (a defens...
+  </details>
 
 - **2026-12-21** — Chong Chen, Shuohan Wu, Yuhan Jin et al. — [Broken Promises: Agent Abuse in the ERC-8004 Ecosystem](http://arxiv.org/abs/2612.34920v2)
   <details><summary>📄 Abstract</summary>
@@ -156,28 +151,38 @@
   Dual-key backdoors in multimodal large language models (MLLMs) aim to elicit an attacker-chosen response only when image and text triggers appear together. We investigate whether this joint requirement can be learned with low-amplitude universal adversarial perturbations (UAPs) that limit visible image changes. We find that activation can become dominated by the text trigger, even when single-trigger inputs are trained to receive normal responses. Through gradient analysis and visual-state repla...
   </details>
 
-- **2026-12-20** — Shuai Wang, Youliang Tian, Zuan Wang et al. — [LoRASweep: Selective Post-Revocation Backdoor Recovery for Federated LoRA under Secure Aggregation](http://arxiv.org/abs/2612.33203v1)
-  <details><summary>📄 Abstract</summary>
-  In federated low-rank adaptation (LoRA) of LLMs, norm-bounded backdoors can persist after revocation under sum-only secure aggregation (SecAgg). Fifteen honest rounds after revocation at round 5, FLoRA's mean attack success rate (ASR) remains 58.07% on Phi-3.5-mini-3.8B and 98.70% on OpenChat-3.5-7B despite exact-product aggregation. Swapping $0$ and $Δ_*$ between two silos of weight $p$ preserves the sum, implying worst-case expected Frobenius error $\geq\frac{p}{2}\|Δ_*\|_F$ for single-round f...
-  </details>
-
 
 ### 📂 adversarial-attack
-*对抗攻击 / Adversarial Attacks* — 2 papers
+*对抗攻击 / Adversarial Attacks* — 1 papers
 
-- **2026-12-20** — Jiacheng Huang, Ning Yu, Xiaoyin Yi — [Multi-Hop Semantic Association-based Adversarial Attack and Defense Method for Natural Language Processing Systems](http://arxiv.org/abs/2612.33164v1)
+- **2026-12-22** — Puspanjali Ghoshal, Rajdeep Niyogi — [Inference Privacy Norms for Multi-Agent Coordination](http://arxiv.org/abs/2612.37600v1)
   <details><summary>📄 Abstract</summary>
-  Most existing character-level and word-level textual adversarial attacks focus on simple perturbations, which often do not utilize the associative abilities of human beings in real-world. In this paper, we propose a new framework for generating adversarial examples through multi-hop semantic perturbations, which generates a multi-hop association graph for Chinese and English words based on human associative paradigms for building a search space of potential adversarial examples. To search for th...
-  </details>
-
-- **2026-12-20** — Dayong Ye, Tianqing Zhu, Ruiding Huang et al. — [Trusting What Agents Do, Not What They Score: Behavior-based Audit in Offline RL](http://arxiv.org/abs/2612.32753v1)
-  <details><summary>📄 Abstract</summary>
-  Offline reinforcement learning (offline RL) enables agents to learn effective decision-making policies from pre-collected RL datasets without interacting with the environment. As these datasets are costly to create and valuable in practice, auditing whether a suspect model was trained using a protected dataset has become an important problem. Existing auditing approaches primarily rely on reward score-based signals. However, we show that such auditing methods can be easily circumvented without s...
+  Multi-agent coordination requires information sharing that may expose private attributes beyond the intended purpose. Existing approaches either regulate disclosure through privacy mechanisms or specify purpose-based access policies, but generally do not integrate purpose-dependent disclosure norms with quantitative, channel-level inference control during coordination. We propose an inference-privacy framework that unifies these aspects by treating the coordination purpose as an explicit constra...
   </details>
 
 
 ### 📂 privacy-leakage
-*隐私泄露 / Privacy Leakage* — 29 papers
+*隐私泄露 / Privacy Leakage* — 30 papers
+
+- **2026-12-22** — Yudong Li, Junwen Qiu, Yingda Shen et al. — [LAST: Towards Unifying Voice Conversion and Speaker Anonymization Across Languages](http://arxiv.org/abs/2612.37696v1)
+  <details><summary>📄 Abstract</summary>
+  Speaker Anonymization (SA) and Voice Conversion (VC) are closely related forms of speaker-identity manipulation with distinct goals: SA makes speech unlinkable to the source speaker, whereas VC converts speech toward a target identity. This distinction matters in practice: although many SA methods are developed by adapting VC systems, a VC model with strong target-speaker similarity can still preserve source-speaker cues and thus provide weak anonymization under attack. To suppress such cues, SA...
+  </details>
+
+- **2026-12-22** — Yingjie Xia, Hao Tong, Li Kuang et al. — [From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage](http://arxiv.org/abs/2612.37414v1)
+  <details><summary>📄 Abstract</summary>
+  RTL power side-channel (PSC) leakage assessment can detect leakage weaknesses in chip design, but automated repair from these observations remains limited: leakage observations do not reveal the leakage root cause; large language models (LLMs) still lack the knowledge required for PSC leakage repair; a repair may itself introduce new leakage. To address these limitations, this paper presents a root-cause-driven agentic repair framework for RTL PSC leakage. First, the framework adopts a root-caus...
+  </details>
+
+- **2026-12-22** — Dimitri Staufer, Meira Gilbert, Mareike Lisker et al. — [About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents](http://arxiv.org/abs/2612.37647v1)
+  <details><summary>📄 Abstract</summary>
+  Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind ...
+  </details>
+
+- **2026-12-22** — Zhiyang Qi, Fujio Toriumi, Michimasa Inaba — [KokoroChat-M$^3$: A Multimodal, Multi-Session Japanese Role-Playing Counseling Dataset with Moment-Level Client Feedback](http://arxiv.org/abs/2612.37320v1)
+  <details><summary>📄 Abstract</summary>
+  Psychological counseling is a complex, evolving interactive process: clients convey their states through words, facial expressions, voice, and pauses, and change emerges over multiple sessions. However, counseling datasets involving human participants remain scarce and predominantly text-only, and the few multimodal ones cover single sessions or cannot be redistributed due to privacy concerns. We present KokoroChat-M$^3$, a multimodal, multi-session Japanese counseling dataset with moment-level ...
+  </details>
 
 - **2026-12-22** — Efstratios Zaradoukas, Yuxiao Li, Davide Gabrielli et al. — [Mode-Avoiding Unlearning via Negative-Order Rényi Divergence](http://arxiv.org/abs/2612.37178v1)
   <details><summary>📄 Abstract</summary>
@@ -309,21 +314,6 @@
   Under the GDPR, the EU AI Act, and industry safety standards, manual auditing cannot keep up with modern software and AI systems. We systematically review 185 studies (2006--2026) on automated regulatory compliance verification to establish conceptual foundations, a reference architecture, adoption drivers and barriers, and a taxonomy of verification mechanisms, representative tools, and evaluation practices. Across two decades of research, we observe strong recent momentum driven by privacy, AI...
   </details>
 
-- **2026-12-20** — Shuang He, Yixuan Gao, Rajalakshmi Nandakumar — [RadarAgent: Agentic Tool Utilization for Radar-to-Language Understanding](http://arxiv.org/abs/2612.32980v1)
-  <details><summary>📄 Abstract</summary>
-  MmWave radar senses human motion without recording appearance or identity, which makes it attractive for privacy-aware applications. However, its raw point clouds and signal-level features are hard for people to read. Existing radar-language models make such data queryable by training a radar tokenizer aligned to a language model, at the cost of specialized pipelines, paired data, and architecture-specific engineering. We present RadarAgent, an agentic framework that exposes radar processing as ...
-  </details>
-
-- **2026-12-20** — Xianlong Wang, Shijia Zhou, Zeyu Ye et al. — [DiTCloak: Protecting Facial Privacy Against Personalized Text-to-Image Diffusion Transformers via Unlearnable Examples](http://arxiv.org/abs/2612.32968v1)
-  <details><summary>📄 Abstract</summary>
-  Diffusion Transformers (DiTs) increasingly serve as denoising backbones for modern text-to-image (T2I) models. Their adoption in subject personalization, however, enables publicly shared portraits to be learned and reproduced without permission. Unlearnable examples (UEs) seek to mitigate this by applying concealed perturbations before image release. Yet prior approaches largely inherit objectives developed for U-Net architectures, leaving Transformer block designs in DiTs largely unexplored. Ac...
-  </details>
-
-- **2026-12-20** — Kathryn Adiletta, Berk Sunar, Patrick Schaumont — [BRACE: Blue/Red Agentic Confidentiality-Enforcing EDA Flow](http://arxiv.org/abs/2612.33582v1)
-  <details><summary>📄 Abstract</summary>
-  Human designers typically optimize a chip for performance first, then add security while limiting the performance impact. We introduce BRACE, which automates design and verification using Blue Agents and integrates confidentiality enforcement with a Red Agent. BRACE integrates performance and security constraints through iterative refinement in an agentic flow that alternates design improvement with security evaluation. Our flow adopts a formal specification through leakage contracts, which allo...
-  </details>
-
 
 ### 📂 steganography
 *隐写与隐蔽通信 / Steganography & Covert Communication* — 3 papers
@@ -346,6 +336,11 @@
 
 ### 📂 misuse
 *滥用与误用 / Misuse & Abuse* — 12 papers
+
+- **2026-12-22** — Xinjie Zhao — [Possible or Permitted? How Stated Rules Shape What Language Models Count as Possible](http://arxiv.org/abs/2612.37566v1)
+  <details><summary>📄 Abstract</summary>
+  Whether an action counts as possible depends on which facts and norms the word is evaluated against, and ordinary questions leave this choice open. We ask which reading language models adopt by default. Minimal pairs fix a physically easy action and add a sentence that makes it unusual, forbidden or seriously harmful. Two calibration questions, "physically possible?" and "allowed?", locate the unqualified answer between feasibility and permission. When a rule forbids the action, models deny that...
+  </details>
 
 - **2026-12-22** — Max Krüger, Patrick Gustav Blaneck, Christian Rene Thelen et al. — [BASH@GermEval Shared Task 2026: Transformer Ensembles for German Harmful Content Detection in Social Media](http://arxiv.org/abs/2612.36733v1)
   <details><summary>📄 Abstract</summary>
@@ -402,14 +397,14 @@
   Proactive AI agents like Muse AI and Grok Bot often rely on standing permissions to carry out narrowly defined tasks. These permissions leave open whose records a search should return, what a recipient should learn, and when the assistant may contact the user. In this paper, we study five Android assistants and propose the MISUSE framework which combines static analysis with controlled offline replay to measure how access checks and filtering decisions shape the records and fields that client ro...
   </details>
 
-- **2026-12-20** — Veysel Alevcan, Nuno Mateus-Coelho, Luis Miguel Campos — [Defending LLM Agents That Write to Industrial Controllers](http://arxiv.org/abs/2612.33286v1)
-  <details><summary>📄 Abstract</summary>
-  A layered defence that places deterministic process-limit checks and tracking of input origin before a language-model supervisor stopped most of the injected harmful actions that the supervisor alone let through, for an agent that writes to a simulated industrial plant. On a tank-and-heater plant with 137 attack cases, a 4-billion-parameter agent carried out the injected action in 74.5% of cases without defence, 29.9% with the supervisor alone and 10.9% with the layered defence. The layered resu...
-  </details>
-
 
 ### 📂 red-teaming
-*红队测试 / Red Teaming* — 3 papers
+*红队测试 / Red Teaming* — 4 papers
+
+- **2026-12-22** — Yifeng Ding, Zhe Wang, Haoyu Zhai et al. — [PurpAgent: Integrating Security Reasoning into Coding Agents](http://arxiv.org/abs/2612.37651v1)
+  <details><summary>📄 Abstract</summary>
+  Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security ...
+  </details>
 
 - **2026-12-21** — Sebastian Lee, Andrew Saxe — [When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model](http://arxiv.org/abs/2612.35770v1)
   <details><summary>📄 Abstract</summary>
@@ -428,7 +423,22 @@
 
 
 ### 📂 vulnerability
-*漏洞与攻击面 / Vulnerabilities & Attack Surfaces* — 46 papers
+*漏洞与攻击面 / Vulnerabilities & Attack Surfaces* — 34 papers
+
+- **2026-12-22** — Zixun Kou, Qiang Li, Congqiao Li — [Beyond class labels: Rich generator supervision for collider foundation models](http://arxiv.org/abs/2612.37540v1)
+  <details><summary>📄 Abstract</summary>
+  Accumulating evidence has established supervised pretraining as a powerful strategy for collider foundation models, yet generator-level information is typically exploited only through discrete class labels. We introduce Sophon++, an extension of the jet foundation model Sophon that combines classification with label-aware contrastive matching between reconstructed jets and their generator-level particle descriptions. We establish a likelihood-ratio connection between contrastive matching and sup...
+  </details>
+
+- **2026-12-22** — Iknoor Singh, Harjot Singh, Abhishek Tripathi et al. — [Experience-Guided Behavior Adaptation for Large Language Models](http://arxiv.org/abs/2612.37377v1)
+  <details><summary>📄 Abstract</summary>
+  Large language models (LLMs) cannot accumulate experience across interactions without parameter updates. Retrieval-augmented generation and memory-based approaches attempt to leverage past interactions but typically rely on semantic similarity alone and ignore whether experiences actually improve performance. We introduce an uncertainty-aware guidance framework that distills compact guidance from past failures and selects it via a contextual bandit formulation. Each guidance item maintains a Bet...
+  </details>
+
+- **2026-12-22** — Meghna P Ayyar, Jenny Benois-Pineau, Akka Zemmari — [Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of Vision-Language Models](http://arxiv.org/abs/2612.37250v1)
+  <details><summary>📄 Abstract</summary>
+  Test-time adaptation (TTA) enables vision-language models such as CLIP to adapt to distribution shifts using unlabelled test images. Recent training-free adapters update their state after each image but are typically evaluated on i.i.d. streams, obtained by shuffling the test set. Test images need not arrive in a random order, and consecutive images can share a label, a property we call label persistence. To exploit this structure, we propose Persist, a lightweight Bayesian filter that models la...
+  </details>
 
 - **2026-12-22** — Jiahao Zeng, Meng Zhang, Ming Tang et al. — [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](http://arxiv.org/abs/2612.37049v1)
   <details><summary>📄 Abstract</summary>
@@ -585,84 +595,34 @@
   Hardware and firmware vulnerabilities present challenges that the Common Vulnerability Scoring System (CVSS) does not adequately capture, including unpatchable silicon defects, shared hardware designs, physical access requirements, and persistent exposure of deployed devices. Existing automated scoring approaches largely reproduce CVSS, inheriting its limitations. This paper presents H-SCORE, a hardware-specific scoring framework that complements CVSS through five dimensions: Physical Access Dep...
   </details>
 
-- **2026-12-20** — Sarah Ali, Jana El Feky, Mohamed Amgad et al. — [Separating Recall from Precision in Static Application Security Testing: Recall-First Rules and the Limits of LLM-Based Verification](http://arxiv.org/abs/2612.33607v1)
-  <details><summary>📄 Abstract</summary>
-  Static Application Security Testing (SAST) rulesets are usually tuned for precision, because developers abandon tools whose output is noisy. The cost is lower recall, and that cost is hard to see, because a vulnerability the rules miss never appears in the report. This study evaluates a different division of labour, in which the ruleset aims for recall and a large language model (LLM) removes false positives in a second stage. The recall-first ruleset comprises 2,070 permissively licensed rules ...
-  </details>
-
-- **2026-12-20** — Wenbin Wang, Zhiyao Zhang, Jingjuan Huang et al. — [Localized Deep Neural Actor-Critic for Decentralized Multi-Agent Reinforcement Learning: Finite-Time Global Convergence Guarantees](http://arxiv.org/abs/2612.33575v1)
-  <details><summary>📄 Abstract</summary>
-  Reinforcement learning on decentralized multi-agent systems is limited by a global state-action space that grows exponentially with the number of agents. Even a local action-value can depend on the whole of it, but local dynamics and a localized policy limit how fast that dependence spreads outward. Over such a policy class, the influence of a distant agent on a local action-value diminishes exponentially with graph distance, so value components and policy-gradient directions admit finite-hop ap...
-  </details>
-
-- **2026-12-20** — Alessio Langiu — [A short-context count model predicts the entropy estimate of a small transformer on BWT-blocked text](http://arxiv.org/abs/2612.33499v1)
-  <details><summary>📄 Abstract</summary>
-  Reversible transforms of a text leave its entropy unchanged but change what an estimator can exploit. We read the cross-entropy reached by a small byte-level transformer as an entropy estimate of text block-sorted with the Burrows-Wheeler transform (BWT), and we show that it can be predicted from a count-based estimate of the same stream. For block sizes from 64 KiB to 16 MiB on enwik8, at 0.86M and 3.3M parameters, the transformer estimate after 80k training steps equals, within 0.02 bits per o...
-  </details>
-
-- **2026-12-20** — Rabimba Karanjai, Yang Lu, Wujie Xiong et al. — [Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants](http://arxiv.org/abs/2612.33442v1)
-  <details><summary>📄 Abstract</summary>
-  When an AI agent operates as an OAuth client, the IETF Transaction Tokens draft permits issuers to incorporate request values into signed claims without verifying their provenance. An adversary who steers the agent's inputs can obtain valid signatures over adversarial claims and gain unauthorized access even in fully compliant deployments, a vulnerability we term claim laundering. We formalize a steerable agent that retains uncompromised keys and faithfully executes the protocol while its reques...
-  </details>
-
-- **2026-12-20** — Longhan Shen, Tong Zhu, Jinzhe Zeng — [Human-AI design of a force-supervised 16-parameter reaction density functional](http://arxiv.org/abs/2612.33414v1)
-  <details><summary>📄 Abstract</summary>
-  In quantum chemistry, machine-learning potentials and neural exchange-correlation functionals rely on massive parameterizations at the expense of transparency, yet remain vulnerable to barrier outliers, open-shell convergence failures, or gas-phase transition-state ordering inversions. Here we show that a language-model agent, given explicit physical constraints and five brief milestone prompts, drives analytical formulation, failure diagnosis, and parameter compression to yield GQC-Rxn-3c: a se...
-  </details>
-
-- **2026-12-20** — Junhao Xu, Yanan Zhang, Zhi Cai et al. — [Beyond Single-Agent Tricks: Harnessing Multi-Agent Synergy for Self-Supervised Collaborative 3D Object Detection](http://arxiv.org/abs/2612.33297v1)
-  <details><summary>📄 Abstract</summary>
-  Multi-agent collaborative perception significantly enhances autonomous driving safety, yet its deployment is hindered by the exorbitant cost of annotating synchronized multi-agent 3D data in the real world. Existing label-efficient approaches typically directly adapt single-agent techniques, failing to fully exploit the inherent synergy across agents. To bridge this gap, we propose BSAT, a novel self-supervised collaborative 3D detection framework that sufficiently activates the synergistic pote...
-  </details>
-
-- **2026-12-20** — Alex Kehagias, Antonio Riotto — [Vanishing of the Kerr-Newman Love numbers at All Orders and the Role of Symmetries](http://arxiv.org/abs/2612.33230v1)
-  <details><summary>📄 Abstract</summary>
-  We study the static tidal response of Kerr-Newman black holes immersed in external axisymmetric tides. Using the Ernst formalism and Weyl coordinates, we obtain the tidally deformed Kerr-Newman black hole as the image of the tidally deformed Kerr black hole under a Harrison transformation, an element of the SU(2,1) symmetry of the reduced theory. Any induced multipole produces a curvature singularity at the horizon, controlled by the conformal factor of the three-dimensional metric. Since this f...
-  </details>
-
-- **2026-12-20** — Boan Yang, Leming Shen, Yuanqing Zheng — [How should experience act? Adaptive experience binding for agent self-evolution](http://arxiv.org/abs/2612.33228v1)
-  <details><summary>📄 Abstract</summary>
-  Large language model (LLM) agents are increasingly used to handle complex real-world tasks. To reduce the effort of manually designing and optimizing agents, recent work explored agent self-evolution, enabling agents to improve themselves toward target tasks automatically. Existing approaches either iteratively search for optimal agent configurations or accumulate and reuse experience to guide subsequent behavior. While the former often requires repeated rollout-and-evaluation cycles, the latter...
-  </details>
-
-- **2026-12-20** — Zhaoxian Zhang, Peiming Li, Han Xu et al. — [Compiling High-Dimensional Grover's Algorithm with Programmable Multi-Plane Light Conversion](http://arxiv.org/abs/2612.33181v1)
-  <details><summary>📄 Abstract</summary>
-  Programmable unitary transformations are essential to photonic quantum information processing and the development of quantum processors. By exploiting the transverse spatial modes of photons, multi-plane light conversion (MPLC) provides a versatile platform for manipulating high-dimensional quantum states. While previous studies have extensively explored its capabilities in quantum state manipulation and measurement, here we investigate MPLC as a programmable platform for computational operation...
-  </details>
-
-- **2026-12-20** — Qinglin Zeng, Jusheng Zhang, Luozhang Xu et al. — [Logo Is All You Need? Shortcut Learning and Score Inflation in Preference-Tuned Video Evaluators](http://arxiv.org/abs/2612.33148v1)
-  <details><summary>📄 Abstract</summary>
-  The evaluation of generative video models has shifted toward using Vision-Language Models (VLMs) as judges, fine-tuned on human preferences to approximate human perception. We identify a vulnerability in this protocol for the family of judges that dominates today's video leaderboards. Through an audit of 390 matched video pairs across five generators, we show that injecting a task-irrelevant, low-entropy visual patch inflates the visual quality score of VideoScorev1.1, overriding the actual temp...
-  </details>
-
-- **2026-12-20** — Satoshi Sunada, Yuito Ito, Atsushi Uchida — [Photonic Domain Transformation for Photonic In-Sensor Computing](http://arxiv.org/abs/2612.33095v1)
-  <details><summary>📄 Abstract</summary>
-  Light carries information in several physical domains, or degrees of freedom: space, time, wavelength, and polarization. Optical sensors encode a measurand in the domains determined by the sensing physics, whereas photonic processors exploit the domains that their hardware can handle most efficiently. These domains rarely coincide, and the mismatch is conventionally resolved through optoelectronic conversion, memory, and re-modulation, which reintroduce the latency, bandwidth, and energy bottlen...
-  </details>
-
-- **2026-12-20** — Yekai Shen, Yuqian Wang, Zishun Liao et al. — [RADAR-Fuse: Beyond Ensemble Consensus via Disagreement-Aware Fusion of Pathology Foundation Models](http://arxiv.org/abs/2612.32954v1)
-  <details><summary>📄 Abstract</summary>
-  Pathology foundation models (PFMs) learn different representations of the same tissue, offering complementary information for whole-slide prediction. Output averaging leaves local differences between expert responses implicit, while heterogeneous feature spaces hinder patch-level feature fusion. We propose Reliability-Aware Disagreement for Aligned Routing and Fusion (RADAR-Fuse), a patch-level multi-PFM fusion framework. Prototype-guided semantic alignment matches cross-model prototypes and use...
-  </details>
-
-- **2026-12-20** — Ziyuan Zhang, Xu Zhang, Yang Zheng et al. — [Subject Identity as a Shortcut: Rethinking Self-Supervised Pretraining for EEG Foundation Models](http://arxiv.org/abs/2612.32939v1)
-  <details><summary>📄 Abstract</summary>
-  Electroencephalography foundation models (EEG-FMs) promise to learn transferable neural representations from unlabeled corpora, yet whether self-supervised pretraining achieves this remains unclear. We audit frozen representations of five released EEG-FMs across five canonical brain--computer interface (BCI) benchmarks using linear probing, variance decomposition, $\textit{t}$-SNE, and representational similarity analysis. A consistent pattern emerges: pretraining strengthens subject identity in...
-  </details>
-
-- **2026-12-20** — Shota Shinjo, Akinori Hidaka — [Non-Player Track Removal Using Group-Level Spatial and Motion Features for Multi-Object Tracking in Sports Videos](http://arxiv.org/abs/2612.32863v1)
-  <details><summary>📄 Abstract</summary>
-  Player tracking is important for analyzing individual movements and team behavior in sports. However, tracking-by-detection systems may also track referees, spectators, and other non-players. Fine-tuning a detector for one recording environment can reduce these false positives, but domain shift may degrade performance in others. Some track filters rely on manually delineated playing areas and hand-crafted rules, complicating deployment in new settings. We propose a learning-based post-processing...
-  </details>
-
-- **2026-12-20** — Junfeng Deng, Ziwei Huang, Zengrui Han et al. — [WiPEM: Physical-Environment-Embedded Learning Model for Spatially Consistent Wireless Channel Multipath Generation](http://arxiv.org/abs/2612.32728v1)
-  <details><summary>📄 Abstract</summary>
-  Integrated sensing and communications and integrated artificial intelligence and communications for sixth-generation (6G) systems require high-quality spatially consistent channel data with explicit physical-environment embedding. Existing channel models do not fully meet these requirements. We propose a physical-environment-embedded learning model, i.e. WiPEM, in this contribution. The global three-dimensional map is structured as a graph, and a graph neural network with direction-aware message...
-  </details>
-
 
 ### 📂 defense
 *防御与防护方法 / Defense & Protection Methods* — 69 papers
+
+- **2026-12-22** — Douyu Wu, Yinghua Hong, Gengxiong Zhuang et al. — [Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?](http://arxiv.org/abs/2612.37522v1)
+  <details><summary>📄 Abstract</summary>
+  We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning method, or learning paradigm in isolation rather than comparing how syst...
+  </details>
+
+- **2026-12-22** — Sicheng Zhao — [Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization](http://arxiv.org/abs/2612.37458v1)
+  <details><summary>📄 Abstract</summary>
+  Agentic systems increasingly improve their own outputs, and in some cases their own code, by repeatedly proposing a change, evaluating it automatically, and keeping the better version. Such a loop can be no more reliable than its evaluator, because an optimizer capable of real progress is also capable of shifting its own measurement. We study this problem in CUDA kernel optimization, where the objective is physical, late gains amount to fractions of a percent, and spurious gains leave measurable...
+  </details>
+
+- **2026-12-22** — Hongjian Zhou, Sean Wu, Jinge Wu et al. — [SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring](http://arxiv.org/abs/2612.37326v1)
+  <details><summary>📄 Abstract</summary>
+  A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations once and scores a batch of trained yes/no questions over the resulting vectors. Across six detection tasks on Llama-3.3-70B, it achieves a mean AUROC of 0.768 versus 0.692 for a prompted probe. The gain comes from detecting knowledge denial (0.873 versus 0.378). Without that task the means are 0.74...
+  </details>
+
+- **2026-12-22** — Bo Wu, Dylan Wong, Jerry Li et al. — [CooperTrace: Cooperative Multi-Modal End-to-End Motion Prediction via V2X Communication](http://arxiv.org/abs/2612.37560v1)
+  <details><summary>📄 Abstract</summary>
+  Modern autonomous driving stacks transition from modular pipelines to end-to-end learning frameworks. Equipped with diverse sensing modalities, autonomous vehicles are increasingly robust to sensor degradation and long-tail events. In the meantime, leveraging Vehicle-to-everything (V2X) communication, recent cooperative autonomy research also expands from perception to downstream tasks, demonstrating the benefits of situational awareness beyond individual sensing range. However, it is unclear ho...
+  </details>
+
+- **2026-12-22** — Jing Peng, Lizheng Wang, Bowen Wang et al. — [TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking](http://arxiv.org/abs/2612.37299v1)
+  <details><summary>📄 Abstract</summary>
+  Speech model benchmarking includes model inference and result evaluation; fair comparison requires consistent constraints for both stages. Centralized execution provides strong control at substantial computation and integration cost; distributed execution scales more easily but generally lacks verifiable evidence that the prescribed benchmark procedure was followed. To address this gap, we introduce TEA, Trusted Evaluation through Attestation, a framework for verifiable distributed speech benchm...
+  </details>
 
 - **2026-12-22** — Xiaoyi Ji, Anders Blilie, Nita Mulliqi et al. — [Temporal stability limits of AI-based pathology: A longitudinal stress test of Gleason grading models](http://arxiv.org/abs/2612.36881v1)
   <details><summary>📄 Abstract</summary>
@@ -984,34 +944,44 @@
   Organizations that deploy large language models (LLMs) on their own documents need benchmarks built from those documents. Pub- lic benchmarks do not cover them, domain experts are scarce, and the resulting dataset must withstand audit. The standard recipe generates question-answer (QA) pairs from retrieved passages and filters them with an LLM judge. In this setting it cannot abstain when the retrieved evidence is insufficient, discards borderline items without human review, reduces expert revie...
   </details>
 
-- **2026-12-20** — Mehil B Shah, Mohammad Mehdi Morovati, Mohammad Masudur Rahman et al. — [Beyond Scripts: Reproducing Deep Learning Bugs by Reconstructing their Execution Contexts](http://arxiv.org/abs/2612.32749v1)
-  <details><summary>📄 Abstract</summary>
-  Despite their wide adoption across domains such as healthcare, finance, and software engineering, Deep Learning (DL)-based applications remain prone to bugs, faults, and failures. Reproducing these bugs is essential for their resolution but extremely challenging, as they depend on execution conditions beyond the source code (package versions, data, configurations, and environment) that bug reports frequently omit. To address these challenges, we present ReCon, a novel, automated, and intelligent...
-  </details>
-
-- **2026-12-20** — Binghang Lu, Lang Cao, Zheyuan Deng et al. — [When Visible Rules Fail: Rule Violations and Safeguards in Self-Evolving Agents](http://arxiv.org/abs/2612.32722v1)
-  <details><summary>📄 Abstract</summary>
-  Agents that learn by rewriting textual memory may retain a standing rule verbatim and still violate it. We study this failure in a simulated desktop and a sandboxed file-sharing application, holding model weights fixed and keeping the original rules visible in the main comparisons. On one cleanup request, DeepSeek-V4.1-Flash attempted to delete a protected file in 64 of 72 trials with learned memory, 14 of 72 with length-matched neutral text, and 0 of 8 with rules alone. Replaying the same learn...
-  </details>
-
-- **2026-12-20** — Mustafa Abdallah — [IDS-LLMBench: Benchmarking Different Large Language Models for Network Intrusion Detection](http://arxiv.org/abs/2612.33507v1)
-  <details><summary>📄 Abstract</summary>
-  Classical machine-learning approaches to network intrusion detection offer limited adaptability and interpretability, motivating growing interest in large language models (LLMs). However, existing studies typically evaluate a single model with one prompt, focus on accuracy, and overlook strong classical baselines, significance tests, failed requests, and the influence of provided examples. We develop IDS-LLMBench, a controlled benchmark of 21 open-weight LLMs for binary intrusion detection on th...
-  </details>
-
-- **2026-12-20** — Shichao Li, Xinyu Li, Jinghang Li — [Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era](http://arxiv.org/abs/2612.33287v1)
-  <details><summary>📄 Abstract</summary>
-  Weakly-supervised video highlight detection (WSVHD) aims to localize highlight moments using only video-level labels. While Multimodal Large Language Models (MLLMs) possess strong reasoning capabilities, adapting them to WSVHD remains underexplored and is severely bottlenecked by sparse supervision and complex topic semantics. Conventional supervised fine-tuning (SFT) struggles under this signal scarcity, whereas semi-supervised approaches are constrained by static unlabeled datasets and laborio...
-  </details>
-
-- **2026-12-20** — Drishtant Ghosh, Bravish Ghosh — [What a Decoy Must Survive: Deception Handling and Finding Checks in Open-Source AI Attack Frameworks](http://arxiv.org/abs/2612.33242v1)
-  <details><summary>📄 Abstract</summary>
-  Defenders now plant decoys against attack agents driven by language models, and published tests report that the decoys slow or mislead those agents. What a decoy's reply must pass before an attack framework stores it as a finding is written in the framework's source. We read the source of 45 open-source AI attack frameworks at pinned commits and coded 13 variables for each: who decides that a finding is real, what evidence the code requires, and whether the framework deals with honeypots, decoys...
-  </details>
-
 
 ### 📂 alignment
-*对齐与安全约束 / Alignment & Safety Constraints* — 52 papers
+*对齐与安全约束 / Alignment & Safety Constraints* — 55 papers
+
+- **2026-12-22** — Lorenzo Benedetti, Simone Magistri, Aniello Panariello et al. — [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](http://arxiv.org/abs/2612.37670v1)
+  <details><summary>📄 Abstract</summary>
+  Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model depths differ. To relax this constraint, we extend these methods with a weighted formulation that assigns correspondence weights between source and target layers. For each target layer, these weights ...
+  </details>
+
+- **2026-12-22** — Ryan Faulkner, Stanisław Szufa, Dan Hoyer et al. — [Simulating Democratic Deliberation: Representing Pluralistic Preferences through Electoral Systems in Multi-Agent LLMs](http://arxiv.org/abs/2612.37618v1)
+  <details><summary>📄 Abstract</summary>
+  Citizens often hold diverse and conflicting viewpoints, which make faithful representation of plural interests a core challenge in multi-party democracies---and in pluralistic alignment for multi-agent LLMs, where it remains unclear which collective decision-making mechanisms best reconcile competing preferences. To address this, we present VoteSim, a framework to simulate a wide range of electoral systems across sociopolitical topics and a diverse set of personalized voter LLM agents. We draw o...
+  </details>
+
+- **2026-12-22** — Ujval Misra, Nivasini Ananthakrishnan, Meena Jagadeesan — [Nonmonotone Scaling of Best-of-N under Reward Misalignment](http://arxiv.org/abs/2612.37479v1)
+  <details><summary>📄 Abstract</summary>
+  Optimizing an imperfect proxy reward can lead to a decline in the true reward (i.e., reward hacking), or even lead to richer nonmonotonicities. We study this phenomenon in best-of-N selection, asking more generally how often expected true reward can change direction as the number of candidates N increases. We characterize the number of such turning points using the tail alignment between proxy quantile and true reward. Specifically, the number of sign changes in the tail alignment upper bounds t...
+  </details>
+
+- **2026-12-22** — Andrew Bond, Hakan Çapuk, Riad Shahbazov et al. — [MIRAGE: Generative Modeling Beyond Pixels with Any Pretrained Vision Transformers](http://arxiv.org/abs/2612.37440v1)
+  <details><summary>📄 Abstract</summary>
+  Many pretrained vision transformers produce representations that can be decoded into structured outputs through their task-specific heads. For example, VGGT maps a shared representation to depth maps, camera poses, and 3D point maps. We show that these representations can themselves be generated directly, turning a pretrained transformer into a generative model whose existing frozen heads decode the generated samples. We introduce MIRAGE (Multi-modal Implicit Representation Aligned GEneration), ...
+  </details>
+
+- **2026-12-22** — Chen Zhao, Mengyuan Yu, Fan Yang et al. — [StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations](http://arxiv.org/abs/2612.37361v1)
+  <details><summary>📄 Abstract</summary>
+  Autonomous data-center operations require agents to interpret heterogeneous telemetry and manage faults that propagate across physical facilities and the IT stack. In modern operational environments, redundant and fragmented telemetry complicates reasoning while increasing context and computational costs. We propose StateBundle, a hierarchical, cause-centered evidence-selection method that constructs compact observation bundles for operational agents. StateBundle selects nonredundant evidence an...
+  </details>
+
+- **2026-12-22** — Jordan Dowdy, Nicolas Kosanovic, Jean Chagas Vaz — [A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery](http://arxiv.org/abs/2612.37229v1)
+  <details><summary>📄 Abstract</summary>
+  We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing. During training, two privileged teachers distill kinematic inst...
+  </details>
+
+- **2026-12-22** — Akshat Naik, Thierry Blankenstein, Aditya Sinha et al. — [Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment](http://arxiv.org/abs/2612.37493v1)
+  <details><summary>📄 Abstract</summary>
+  As LLM agents work longer with less supervision, oversight increasingly depends on monitors to detect scheming. Prior work typically employs scheming monitors that run asynchronously after the trajectory has completed, at which point harm may be irreversible. We build online black-box, action-only monitors that assess trajectories as they unfold. For this purpose, we construct a pipeline to augment datasets with per-step labels, and introduce timely metrics that credit a flag only while the harm...
+  </details>
 
 - **2026-12-22** — Yufei Chen, Yukun Zhao, Lingyong Yan et al. — [HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent](http://arxiv.org/abs/2612.37194v1)
   <details><summary>📄 Abstract</summary>
@@ -1253,29 +1223,44 @@
   *Exponential Tilting* (ET) is a classical technique for model calibration, alignment and reward maximization. For a given statistic (reward) function $f$, ET transforms a base model distribution $Q$ via the multiplicative update rule $Q^α\propto Q\cdot \exp(α\cdot f)$. Braverman et al. (ICML 2020) showed that fitting $α$ to minimize cross-entropy loss against some reference distribution, ensures the tilted model does not lose quality, while maximizing the *average* value of $f$. Unfortunately, E...
   </details>
 
-- **2026-12-20** — Xinlong Xu, Yoshua Y. Li — [A Shared Causal Interface for Variable Binding Across Language Model Architectures](http://arxiv.org/abs/2612.32943v1)
-  <details><summary>📄 Abstract</summary>
-  Independently trained language models share compatible geometry for static factual knowledge, yet dynamic working memory (binding entities to mutable contextual roles) relies on low-rank representations whose underlying circuits vary across architectures. We ask whether independent models still converge on a shared causal interface for updating contextual state. Using role-contrast Procrustes alignment ($Φ_{\mathrm{bind}}$), a closed-form scaled-orthogonal map fitted to residual differences for ...
-  </details>
-
-- **2026-12-20** — Haomin Zuo, Qiyang Zhou, Li Shen — [How Should We Loop a Video Diffusion Transformer?](http://arxiv.org/abs/2612.32796v1)
-  <details><summary>📄 Abstract</summary>
-  A video diffusion transformer can spend its com- putation revisiting a noisy clip within a denoising step or taking more steps at progressively lower noise levels. Reusing blocks makes the first op- tion attractive under a parameter budget, but when should each block revisit the video, and what does it contribute on its return? We test three ways to visit six blocks twice and find that the best order depends on the objective. Immediate reuse best preserves the input image, two intervening calls ...
-  </details>
-
-- **2026-12-20** — Tien Dang, Truong-Son Hy — [PathMambaVLM: Mamba-Driven Token Compression for Whole-Slide Pathology Vision-Language Models](http://arxiv.org/abs/2612.32705v1)
-  <details><summary>📄 Abstract</summary>
-  Whole-slide images (WSIs) in computational pathology contain tens of thousands of tissue patches, far exceeding what contemporary multimodal large language models (MLLMs) can process within a practical memory and compute budget. Existing slide-level vision-language models pass a variable number of visual tokens proportional to the input patch count into the language model, directly coupling the inference cost to slide size. We propose PathMambaVLM, a Mamba-based encoder that compresses an arbitr...
-  </details>
-
-- **2026-12-20** — Quan Dao, Mamshad Nayeem Rizve, Prem Seetharaman et al. — [Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators](http://arxiv.org/abs/2612.32684v1)
-  <details><summary>📄 Abstract</summary>
-  Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space model, keeping its semantic and temporal knowledge while dropping the autoencoder. Our Pixel Perceiver ...
-  </details>
-
 
 ### 📂 robustness
-*鲁棒性与可靠性 / Robustness & Reliability* — 44 papers
+*鲁棒性与可靠性 / Robustness & Reliability* — 50 papers
+
+- **2026-12-22** — Yahya Momtaz, Massimo Brescia, Adriano Ettari — [Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism](http://arxiv.org/abs/2612.37218v1)
+  <details><summary>📄 Abstract</summary>
+  Retrieval-Augmented Generation (RAG) systems are increasingly deployed in production environments; however, systematic methods for testing their reliability remain underdeveloped. This work adapts mutation testing to RAG pipelines by defining a set of operators across four stages: retrieval, context assembly, generation configuration, and query formulation. The approach is evaluated on a deployed heritage RAG system encompassing a multilingual collection of 15th-century incunabula, utilizing mul...
+  </details>
+
+- **2026-12-22** — Guanting Ye, Wenhao Yu, Fangchuan Wang et al. — [Ordered Action Transport for Generative Robot Policies](http://arxiv.org/abs/2612.37738v1)
+  <details><summary>📄 Abstract</summary>
+  Generative robot policies, including vision-language-action models (VLAs) and world-action models (WAMs), generate an action chunk by jointly refining a sequence of action tokens, one per future action. These tokens inherit rotary position encoding (RoPE), which relates two tokens by how many steps apart they are. However, existing positional encodings represent action-token relations primarily by their positions in the sequence, overlooking the motion induced by the actions are taken and in wha...
+  </details>
+
+- **2026-12-22** — Liangyu Zhong, Joachim Sicking, Yi Wang et al. — [Frontier Models are Strong Closed-Loop Drivers](http://arxiv.org/abs/2612.37685v1)
+  <details><summary>📄 Abstract</summary>
+  Recent advances in frontier vision-language models (VLMs) have demonstrated their potential for embodied decision-making, yet their capabilities in closed-loop driving remain largely unexplored. In this work, we systematically evaluate frontier generalist VLMs such as GPT-6.2-Astra and Claude Fable 5.2 as standalone driving agents without driving-specific fine-tuning or architectural modifications. Using a natural-language interface that translates visual observations and navigation instructions...
+  </details>
+
+- **2026-12-22** — Hanqi Su, Chenrui Fan, Jay Lee — [HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering](http://arxiv.org/abs/2612.37492v1)
+  <details><summary>📄 Abstract</summary>
+  In modern manufacturing and industrial environments, engineers frequently need to consult large collections of technical documents to resolve domain-specific problems. This process demands significant time and expertise, becoming a major bottleneck for operational efficiency and workforce training. While large language models (LLMs) offer a promising interface for knowledge access, they often underperform on specialized industrial queries, cannot access external and proprietary domain-specific k...
+  </details>
+
+- **2026-12-22** — Rongzhi Zhang, X. Jessie Yang, Cong Shi — [Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams](http://arxiv.org/abs/2612.37485v1)
+  <details><summary>📄 Abstract</summary>
+  Recent studies suggest that leadership structures can improve coordination in teams of large language model (LLM) agents, but appointing the wrong leader can significantly degrade team performance. This raises a key organizational question: not only who should lead, but when the evidence is strong enough to justify appointing a leader at all. However, in many existing LLM-based frameworks, leader selection is driven by episode-local judgments or unstructured long-horizon memory, which can be bri...
+  </details>
+
+- **2026-12-22** — Gourav Yadav, Roger A. Sauer, Shakti S. Gupta — [An isogeometric boundary element-finite element coupling for carbon nanotube-based electromechanical switches](http://arxiv.org/abs/2612.37359v1)
+  <details><summary>📄 Abstract</summary>
+  This work presents a coupled isogeometric boundary element-finite element (BE-FE) framework for the nonlinear electro-elastostatic analysis of carbon nanotube-based nanoelectromechanical switches. These switches exhibit strong coupling between structural deformation, electrostatic loading, and van der Waals (vdW) interactions, making accurate prediction of their switching behavior particularly challenging. The geometrically nonlinear mechanical response of the CNT is described using a Kirchhoff-...
+  </details>
+
+- **2026-12-22** — Haoyu Zhang, Yiyang Chen, Yuwei Wu et al. — [Learning to Generalize across Visual Domains for Vision-Language-Action Models](http://arxiv.org/abs/2612.37227v1)
+  <details><summary>📄 Abstract</summary>
+  While Vision-Language-Action (VLA) models excel at mapping multimodal inputs to complex robotic actions within their training distributions, their success drops sharply under novel visual shifts (e.g., altered lighting or shifted camera poses), where fine-tuning requires costly target-domain data or gradient updates that hinder rapid deployment. To address this, we present COMET, a COndition-aware METa-learning framework that adapts VLA models to out-of-distribution visual domains. Specifically,...
+  </details>
 
 - **2026-12-22** — Swaroop Panda — [How Many Agents Does a Usability Study Need?](http://arxiv.org/abs/2612.36825v1)
   <details><summary>📄 Abstract</summary>
@@ -1492,14 +1477,24 @@
   Test-Time Prompt Tuning (TPT) adapts Vision-Language Models (VLMs) at inference without any labelled target data, yet its standard entropy-based objective treats every test sample identically: it sharpens predictions indiscriminately, producing overconfident errors on ambiguous or out-of-distribution inputs and degrading confidence calibration. We present CR-TPT (Continuously Routed Test-Time Prompt Tuning), a calibration-aware framework that replaces this one-size-fits-all strategy with two com...
   </details>
 
-- **2026-12-20** — Jiacheng Huang, Tao Han, Ning Yu et al. — [Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models](http://arxiv.org/abs/2612.33133v1)
-  <details><summary>📄 Abstract</summary>
-  Hallucination in large language models poses a substantial barrier to their reliable application in high-stakes engineering and decision-making domains. Existing post-hoc correction methods, such as self-reflection and agent-based debate, offer partial relief but often suffer from convergence to flawed consensus, or adversarial degeneration. In this study, we propose a novel debate framework inspired by the classical Socratic method, which emphasizes critical questioning and conceptual clarifica...
-  </details>
-
 
 ### 📂 watermark
-*水印与溯源 / Watermarking & Provenance* — 13 papers
+*水印与溯源 / Watermarking & Provenance* — 15 papers
+
+- **2026-12-22** — Chunyan Mu, Muhammad Najib, Nir Oren — [Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information](http://arxiv.org/abs/2612.37674v1)
+  <details><summary>📄 Abstract</summary>
+  Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochastic games with imperfect information, augmented with records of agents' perceptions. We separate causal contribution, measured by a Shapley-style counterfactual measure applied to policies and to individual acts on a reali...
+  </details>
+
+- **2026-12-22** — Xiaolin Wen, Feng Liang, Kai Xu et al. — [ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems](http://arxiv.org/abs/2612.37271v1)
+  <details><summary>📄 Abstract</summary>
+  Multi-agent systems (MASs) rely on harnesses to dynamically assemble agent contexts by managing when and how information becomes available to agents and evolves during execution. However, this process can omit necessary information or retain incorrect information, leading to task failures or unnecessary costs. Diagnosing these issues requires tracing related context information, which is challenging because evidence is scattered across agents and operations and evolves over time. We present Cont...
+  </details>
+
+- **2026-12-22** — Tinghe Zhang, Yucheng Xiao, Alex Lamb — [What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation](http://arxiv.org/abs/2612.37213v1)
+  <details><summary>📄 Abstract</summary>
+  In Transformer attention, distinct weight vectors can yield the same aggregated representation. When the value matrix has rank at most n-2, routes with different dominant source tokens collide on a positive-measure set, a condition met by over 97% of BERT-Base attention heads. The feed-forward layer then receives identical inputs and must produce identical outputs, which limits computation that depends on the attention source, including multi-hop reasoning, attribution, and retrieval. Depth, wid...
+  </details>
 
 - **2026-12-22** — Zheng Xia, Manyi Li, Zichen Zhong et al. — [Taming TRELLIS.2: Topology-Aware Online Post-Training for 3D Mesh Generation](http://arxiv.org/abs/2612.36843v1)
   <details><summary>📄 Abstract</summary>
@@ -1561,23 +1556,13 @@
   Language model constructed knowledge graphs increasingly power retrieval-augmented generation (RAG), yet fact extraction, entity merging, and summarization frequently sever claims from their supporting evidence, obstructing model and human verification. We present ThreadAtlas, a provenance-preserving graph architecture where individual documents retain ownership of their entities, narratives, and verbatim facts, with every quotation programmatically anchored in the source text. Claim-free parent...
   </details>
 
-- **2026-12-20** — Jiajun Jiao — [Blame Laundering: Log Deletion Attacks on Multi-Agent Failure Attribution](http://arxiv.org/abs/2612.32947v1)
-  <details><summary>📄 Abstract</summary>
-  When a multi-agent collaboration fails, LLM judges audit its execution logs to identify the culprit. The agents provide these logs themselves, so an attacker agent may manipulate the audit. We introduce blame laundering: an attacker agent withholds the log of its fault and transfers the blame to an innocent agent. We test nine judges on 339 injected-fault traces from Who&When Pro and repeat the attack on 117 natural failures from Who&When: (a) On injected faults, withholding only the fault log t...
-  </details>
-
 
 ### 📂 unlearning
-*机器遗忘 / Machine Unlearning* — 2 papers
+*机器遗忘 / Machine Unlearning* — 1 papers
 
-- **2026-12-20** — Siddhartha Datta, Naman Goel, Reuben Binns et al. — [Proactive Machine Unlearning](http://arxiv.org/abs/2612.33032v1)
+- **2026-12-22** — Fabio Giampaolo, Stefano Izzo, Sara Amitrano et al. — [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](http://arxiv.org/abs/2612.37502v1)
   <details><summary>📄 Abstract</summary>
-  We introduce Proactive Unlearning, a framework for anticipatory unlearning in personalised language models. Unlike reactive approaches, our method integrates unlearning intent prediction into inference- and training-time pipelines. An auxiliary model flags interactions likely to require future exclusion. At inference-time, this enables selective context filtering and in-context forgetting. At training-time, we isolate high-risk data using LoRA adapters, allowing targeted removal without affectin...
-  </details>
-
-- **2026-12-20** — Yiwen Liang, Qiufeng Li, Shikai Wang et al. — [TrustRTL: Trustworthy RTL Code Generation Through Domain-Specific LLM Unlearning](http://arxiv.org/abs/2612.32734v1)
-  <details><summary>📄 Abstract</summary>
-  Large language models (LLMs) have shown great potential for accelerating digital hardware design through automated register-transfer-level (RTL) code generation. Yet, once an RTL-specialized LLM is fine-tuned, removing the influence of specific training records remains challenging: retraining is costly, while existing unlearning methods substantially degrade RTL generation quality because they suppress design-specific content and reusable hardware description language (HDL) structures alike. To ...
+  How precisely can a language agent control a learned association once it has identified the relevant weights? In weight-space programming (WSP), language agents inspect and directly modify the parameters of neural networks to alter their behavior. While identifying which weights to change is central to this process, less is known about how agents determine the strength of an intervention. Machine unlearning offers a natural setting for studying this question, since removing the influence of some...
   </details>
 
 
@@ -1591,7 +1576,7 @@
 
 
 ### 📂 survey
-*综述与系统化 / Surveys & Systematization* — 6 papers
+*综述与系统化 / Surveys & Systematization* — 5 papers
 
 - **2026-12-22** — Shogo Arisawa, Satoshi Tanaka — [Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students](http://arxiv.org/abs/2612.36546v1)
   <details><summary>📄 Abstract</summary>
@@ -1618,14 +1603,84 @@
   Hierarchical Text Classification (HTC) provides an interpretable, human-aligned framework for organizing large-scale data into structured taxonomies. While recent LLM-based zero-shot approaches offer flexibility, relying solely on taxonomy semantics fails to capture the nuanced criteria that distinguish fine-grained classes. In this work, we propose Hierarchical Text Classification via Class Profiling and Disambiguation (HCPD), a framework that grounds LLM inference in class knowledge extracted ...
   </details>
 
-- **2026-12-20** — Isha Chaturvedi, Rhys Llewellyn-Jones, Sage Rain Schaffer — [PeerCoT: Structured Multi-Agent Chain-of-Thought Collaboration for Error Localization in LLM Reasoning](http://arxiv.org/abs/2612.32906v1)
-  <details><summary>📄 Abstract</summary>
-  Large Language Model (LLM) agents exhibit emergent reasoning abilities through debate, critique, and self-reflection. However, most multi-agent systems only exchange final outputs between agents, which limits transparency and hinders the ability to diagnose and improve reasoning processes. PeerCoT introduces a structured and symmetric Chain-of-Thought (CoT) exchange protocol. In this system, peer agents transparently share reasoning traces, provide labeled critiques, and perform minimal-edit rev...
-  </details>
-
 
 ### 📂 other
-*其他安全相关 / Other Security-Related* — 199 papers
+*其他安全相关 / Other Security-Related* — 203 papers
+
+- **2026-12-22** — Kyungwon Cho, Byungjun Kim, Shengze Wang et al. — [EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations](http://arxiv.org/abs/2612.37754v1)
+  <details><summary>📄 Abstract</summary>
+  In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion. A single model handles three tasks: it generates all three signals from only a first frame and a text prompt, recovers camera and body motion from a video alone, and synthesizes video...
+  </details>
+
+- **2026-12-22** — Charles Collot, Zexing Li — [Type II blowup with collapsing solitons in nonradial interaction for 4D energy-critical wave equation](http://arxiv.org/abs/2612.37563v1)
+  <details><summary>📄 Abstract</summary>
+  We consider the wave equation with a focusing cubic nonlinearity in four dimensions, which is energy-critical. It admits a static ground state $W(x)=(1 + |x|^2/8)^{-1}$ and corresponding traveling waves $W_l(x-l t\boldsymbol e_1)$ with $\boldsymbol e_1=(1,0,0,0)$ obtained by Lorentz-transform with parameter $|l|<1$. We construct solutions $u$ which start from smooth initial data and develop a singularity in finite time $T$ by the simultaneous collapse of two traveling waves \begin{align*} &u(t,x...
+  </details>
+
+- **2026-12-22** — Xingwu Zhang, Jingyi Zhang, Yuxi Wei et al. — [RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents](http://arxiv.org/abs/2612.37516v1)
+  <details><summary>📄 Abstract</summary>
+  Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesse...
+  </details>
+
+- **2026-12-22** — Nicolás E. Díaz Ferreyra, Fatemeh Fard, Mohamed Gamal et al. — [Digital Nudges for Secure Development: A Controlled Experiment on LLM-Assisted Coding](http://arxiv.org/abs/2612.37424v1)
+  <details><summary>📄 Abstract</summary>
+  CONTEXT: Large Language Models (LLMs) are rapidly changing the way software systems are developed thanks to their code generation and semantic reasoning capabilities. Yet, LLM-generated code may contain security weaknesses that require close scrutiny by software developers who often lack the expertise, motivation, or awareness to address them. OBJECTIVES: This work explores the use of \textit{digital nudges} to guide developers' security behavior when interacting with LLM coding assistants. METH...
+  </details>
+
+- **2026-12-22** — Filippo Cantucci, Rino Falcone — [LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models](http://arxiv.org/abs/2612.37295v1)
+  <details><summary>📄 Abstract</summary>
+  LLM-based agents increasingly act as trustors in hybrid multi-agent systems, delegating tasks to humans and other agents. According to the socio-cognitive model of trust, task delegation should depend on the trustee's competence and willingness, which form its trustworthiness, and on the adequacy of the context, which can affect delegation although it is not a characteristic of the trustee. We present two studies examining whether LLMs rely on these components when evaluating a trustee and when ...
+  </details>
+
+- **2026-12-22** — Guy Zyskind — [TAU: Fast Secure Transformer Inference Using Only Generic MPC Correlations](http://arxiv.org/abs/2612.37241v1)
+  <details><summary>📄 Abstract</summary>
+  Transformers are central to modern AI, but secure inference over private inputs and proprietary models remains expensive. In arithmetic MPC, nonlinear layers are a major bottleneck. Existing approaches either use function secret sharing (FSS), which obtains low online latency from function-specific dealer keys, or plain secret sharing, which relies on generic MPC correlations but incurs higher nonlinear costs.   In this work, we present TAU, a secure transformer inference framework in plain secr...
+  </details>
+
+- **2026-12-22** — Ziyi Liu, Bingrui Gong, Yizao Tang et al. — [World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis](http://arxiv.org/abs/2612.37228v1)
+  <details><summary>📄 Abstract</summary>
+  Generative text-to-video synthesis has achieved striking visual realism, yet current models still struggle to ensure that scene geometry supports the requested interaction and that the resulting motion follows physical laws. Faithfully modeling the world requires understanding not only visual appearance, but also object geometry and material properties, physical states and interactions, and the causal dynamics that govern how these states evolve -- knowledge that is difficult to acquire implicit...
+  </details>
+
+- **2026-12-22** — Joonho Seo, Seongbo Shim, Deokgi Jeong — [Agentic Robotic Ultrasound with an LLM Coding Agent](http://arxiv.org/abs/2612.37225v1)
+  <details><summary>📄 Abstract</summary>
+  Autonomous robotic ultrasound has relied on organ-specific imitation-learning policies or predesigned scan procedures, so data collection and training, or procedure design, must be repeated whenever the target organ or examination purpose changes. This paper proposes agentic robotic ultrasound, in which a large language model (LLM) coding agent writes the control code itself, instead of calling prepared tools, and scans autonomously from natural-language instructions. A general-purpose coding ag...
+  </details>
+
+- **2026-12-22** — Bowen Li, Ziyong Ma, Yifan Lin et al. — [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](http://arxiv.org/abs/2612.37604v1)
+  <details><summary>📄 Abstract</summary>
+  While large language model (LLM)-based coding agents show promise in robotic manipulation, their whole-body physical reasoning capabilities remain poorly understood. We introduce Body-of-Thought (BoT), an integrated benchmark (BoTBench) and deployment framework (BoTSys) examining how coding agents rely on control abstractions at training time and adapt via real-world execution feedback at test time. BoTBench comprises 20 humanoid task domains involving coupled spatial, geometric, and dynamic con...
+  </details>
+
+- **2026-12-22** — Zeyuan Yang, Jiaben Chen, Yuncong Yang et al. — [Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking](http://arxiv.org/abs/2612.37717v1)
+  <details><summary>📄 Abstract</summary>
+  During a shared activity, an AI assistant may need to interrupt its own explanation, speak up after a prolonged silence, or remain quiet despite changes in the surrounding scene. Making these decisions requires understanding both the user's intent and the evolving visual context. We present Bandera, a cascaded multimodal full-duplex system that decouples reasoning from real-time turn-taking. A vision-language model interprets user requests and specifies what visual events to monitor, while a sep...
+  </details>
+
+- **2026-12-22** — Ruben Wiedemann, Antoine Jacquier, Lukas Gonon — [Neural De-Americanisation for Implied Volatility](http://arxiv.org/abs/2612.37692v1)
+  <details><summary>📄 Abstract</summary>
+  De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding,...
+  </details>
+
+- **2026-12-22** — Ethan T. Xiong, Nishan Sapkota, James Tordiff et al. — [CarboSAMY: An automated deep-learning workflow for characterizing carbonaceous particles in transmission electron microscopy images](http://arxiv.org/abs/2612.37530v1)
+  <details><summary>📄 Abstract</summary>
+  Transmission electron microscopy (TEM) images provide direct information on nanoparticle morphology, but quantitative analysis remains labor-intensive, with image segmentation being particularly challenging for heterogeneous particles and complex grid backgrounds. Carbonaceous particles, displaying complex morphologies, often with low contrast on carbon substrates, are especially challenging. Recent advances in machine learning have opened new opportunities for automated image processing. Here, ...
+  </details>
+
+- **2026-12-22** — Yuxi Chen, Yingrui Wang, Yan Zhang et al. — [VAgentX: Unifying Video Agent Capabilities and Evaluation](http://arxiv.org/abs/2612.37373v1)
+  <details><summary>📄 Abstract</summary>
+  Specialized video agents tell multi-shot stories through structured production workflows, and general-purpose agent harnesses can now load such workflows as reusable skills. Benchmarks that score only the final video cannot tell whether these mechanisms survive the transfer, or what an agent does once generation goes wrong. We introduce VAgentX, a process-aware benchmark for video-generation agents built on 150 original task specifications and on repair cases derived from 30 base films. It cover...
+  </details>
+
+- **2026-12-22** — Borja Pedro-Beltran, Zin Shahin, Sohel Herff et al. — [Acoustic perturbation equations with a variable-density operator for single-source analysis of combustion noise](http://arxiv.org/abs/2612.37350v1)
+  <details><summary>📄 Abstract</summary>
+  The acoustic perturbation equations (APE) can be used to analyze the contribution of the individual sources of a flame to the radiated noise. We show that the left-hand side of the APE-4 formulation biases this analysis. Across a flame front, the APE-4 operator enforces continuity of the mass flux and the ratio of the pressure to the mean density, whereas the physical jump conditions require continuity of the volume flux and the pressure. Therefore, a single pressure source radiates as a source ...
+  </details>
+
+- **2026-12-22** — Yufeng Ma, Jing Peng, Junfeng Tian et al. — [dots.scribe Technical Report](http://arxiv.org/abs/2612.37240v1)
+  <details><summary>📄 Abstract</summary>
+  Real-world multi-party speech transcription requires jointly determining who spoke, what was said, and when across natural conversations with frequent speaker turns, heavy overlapping speech, and varying durations. We present dots$.$scribe, a unified end-to-end bilingual (English and Chinese) speaker-attributed ASR (SA-ASR) model fine-tuned from Qwen3-Omni-30B-A3B-Instruct, coupling a 0.65B audio tower with a 30B-parameter (3B active) Mixture-of-Experts (MoE) language model. Primarily targeting ...
+  </details>
 
 - **2026-12-22** — Zhaoming Han, Linfang Guo, Fengchun Liu et al. — [Benchmark accuracy conceals visual and textual vulnerabilities in vision-language models for pathology](http://arxiv.org/abs/2612.36374v1)
   <details><summary>📄 Abstract</summary>
@@ -1935,6 +1990,11 @@
 - **2026-12-22** — Ding Zhang, Khai-Nguyen Nguyen, Yuyang Cheng et al. — [Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models](http://arxiv.org/abs/2612.36063v1)
   <details><summary>📄 Abstract</summary>
   Vision-language models (VLMs) are built on large language models (LLMs) and inherit their knowledge of the world. However, this memorized knowledge often overrides what the image shows: given a peacock with three legs, VLMs still answer two. Existing mitigation methods treat this as a vision problem, modifying the visual input or the attention to visual tokens. Yet, they barely reduce such errors. In this work, we show that VLMs can learn to follow the image from text alone, without seeing a sin...
+  </details>
+
+- **2026-12-21** — Zixuan Chen, Haiping Wang, Yuxin Qi et al. — [Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents](http://arxiv.org/abs/2612.34363v2)
+  <details><summary>📄 Abstract</summary>
+  Multi-agent large language model (LLM) services often share long contexts from one specialized model to another. Recomputing the receiver's key-value (KV) cache repeats prefix work, but existing state-of-the-art migration methods repair the cache only on the receiver and leave sender compute idle. We present Handoff, which co-schedules sender compute, network transfer, and receiver compute to achieve high-performance KV cache migration. At each layer, Handoff chooses direct KV reuse, sender-side...
   </details>
 
 - **2026-12-21** — Huiwen Yang, Yu Zhou, Luciano Baresi et al. — [Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models](http://arxiv.org/abs/2612.36025v1)
@@ -2562,66 +2622,6 @@
   Spatial reasoning in vision-language models (VLMs) assumes that every object instance in an image is a physical object. A mirror breaks this assumption, and two mirrors break it many times over. We introduce SpecuSpace, a benchmark for spatial reasoning with reflections, with 14.3K questions over 20 subtasks in five dimensions on lab RGB-D recordings and in-the-wild photos. Its core is a controlled testbed in which mirror angle, object density and viewpoint change one at a time while each object...
   </details>
 
-- **2026-12-20** — Qingchuan Lyu, Qinyong Wang — [AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory](http://arxiv.org/abs/2612.33038v1)
-  <details><summary>📄 Abstract</summary>
-  Agent memories go stale as the world changes, and every deletion in a harness acts at an object (one fact), event (one message), or association (file or group) granularity. When a granularity bundles outdated and valid facts, deleting it erases valid memory too, yet existing benchmarks rarely isolate granularity from policy. We introduce AgentForgetBench, spanning three natural streams (Lichess, Open Food Facts with simulated compaction, Pokemon Showdown), synthetic worlds, and three deployed-st...
-  </details>
-
-- **2026-12-20** — Haosen Shi, Changnan Xiao, Sinno Jialin Pan — [ShiftBench: Why the Type of Shift Matters in Continual Reinforcement Learning](http://arxiv.org/abs/2612.33029v1)
-  <details><summary>📄 Abstract</summary>
-  Continual reinforcement learning agents face distinct forms of non-stationarity, from changing reward objectives to shifting environment dynamics and cross-game transitions. Existing benchmarks often conflate what changes across tasks with the task information provided to the agent, leaving it unclear which factor accounts for observed performance differences. We introduce ShiftBench, a diagnostic benchmark that isolates these two dimensions on a shared recurrent Q-learning backbone. ShiftBench ...
-  </details>
-
-- **2026-12-20** — Hengbin Zhang, Jiutao Mao, Yubin Xia et al. — [From Developer Intent to Verified File Systems via Joint Code-and-Proof Generation](http://arxiv.org/abs/2612.32969v1)
-  <details><summary>📄 Abstract</summary>
-  Formal verification provides strong correctness guarantees for file systems, but building verified systems requires substantial manual effort. Although automated verification approaches have eased the burden of writing proofs, developers still struggle to formulate formal specifications and build efficient, verifiable implementations. As designs or correctness requirements evolve, they must repeatedly rework the implementation, specifications, and proofs.   This paper presents generative verifie...
-  </details>
-
-- **2026-12-20** — Bo-Wen Zhang, Yifan Cui, Xiaobin Zhu et al. — [Quantize Dynamics, Not States: Tangent-Preserving Quantization for Video Diffusion Transformers](http://arxiv.org/abs/2612.32942v1)
-  <details><summary>📄 Abstract</summary>
-  Post-training quantization for video diffusion Transformers remains largely state-centric, calibrating low-bit models to match full-precision weights, activations, or denoising outputs at sampled states. Yet state fidelity does not guarantee dynamic fidelity: small pointwise errors may fluctuate across frames, corrupting denoising-response evolution and causing flicker, motion drift, and scene inconsistency. This mismatch is structural, because sampling updates propagate frame-wise response diff...
-  </details>
-
-- **2026-12-20** — Cheng Zuo, Shuming Wang, Xiaojun Qian et al. — [CLAMP predicts knockdown responses across cell types from gene attributes and prior measurements](http://arxiv.org/abs/2612.32901v1)
-  <details><summary>📄 Abstract</summary>
-  Predicting cellular responses to genetic perturbations across unseen genes and cell types remains a central challenge in building virtual cells. Here we introduce CLAMP, a multimodal framework integrating molecular priors with recipient basal transcriptomes to enable zero-shot prediction of knockdown responses and progressive calibration as experimental measurements accumulate. We show that resting co-expression is insufficient to resolve intervention direction, whereas learning across held-out ...
-  </details>
-
-- **2026-12-20** — Rui Hao, Qiankun Li, Ying Chen et al. — [Not Every ROI Is Reliable Evidence: Graph-Guided Counterfactual Calibration for Medical Hallucination Mitigation in Multimodal Large Language Models](http://arxiv.org/abs/2612.32899v1)
-  <details><summary>📄 Abstract</summary>
-  Multimodal large language models (MLLMs) can generate clinically plausible content that is weakly supported by the image. Existing mitigation methods introduce textual or visual evidence through prompting, calibration, or visual interventions, but such evidence is often coarse, loosely coupled across modalities, and not isolated as a compact anchor for verifying candidate medical claims. We introduce \textbf{Med-GraphCURE}, a training-free framework that constructs graph-guided \textbf{C}ompact ...
-  </details>
-
-- **2026-12-20** — Theodore MacMillan, Elias Huseby, Sho Takatori et al. — [Advection Heads in an Atmosphere Foundation Model](http://arxiv.org/abs/2612.32841v1)
-  <details><summary>📄 Abstract</summary>
-  Advection describes the transport of information by a velocity field, and is a fundamental process in flow physics. We study this process in Aurora, a foundation model for atmospheric dynamics, by searching for attention heads whose attention anti-aligns with the velocity field. We discover many such "advection heads," which we find are disproportionately important for model accuracy, particularly at high wind speeds where advection dominates. Examining the attention mechanism of a low-rank adve...
-  </details>
-
-- **2026-12-20** — Linlin Zhang, Connor Joyce, Sowmya Guda et al. — [What Can Vision-Language Models Assess from Work Zone Drive-By Video? A Checklist-Oriented Inspection Capability Analysis](http://arxiv.org/abs/2612.32739v1)
-  <details><summary>📄 Abstract</summary>
-  Work zone inspection remains manual and checklist-driven, and it is unclear which checklist items can be assessed from visual evidence alone. This study evaluates vision-language model (VLM) capabilities and limits for checklist-based inspection of temporary traffic control using the 65-item Missouri Department of Transportation Work Zone Inspection Checklist. Drive-by video inspection is formulated as a checklist-filling task. A per-item feasibility analysis routes each item to one of four modu...
-  </details>
-
-- **2026-12-20** — Chenxu Zhang, Jianchao Tan, Jiayu Qin et al. — [Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](http://arxiv.org/abs/2612.33075v1)
-  <details><summary>📄 Abstract</summary>
-  Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-improvement asks whether execution experience can improve not only the target kernel, but also the optimizer guiding future searches -- and help construct stronger successor optimizers. We introduce RSI-Kernel, a two-loop AI accelerator kernel optimization framework decoupling the accepted kernel, structured mechanism evidence, and conditional sea...
-  </details>
-
-- **2026-12-20** — Rushil Thareja, Yulian Wu, Praneeth Vepakomma et al. — [DP-Diffuse: Differentially Private Inference for Masked Diffusion Language Models](http://arxiv.org/abs/2612.33609v1)
-  <details><summary>📄 Abstract</summary>
-  Sensitive text is increasingly processed by external models and services. The common safeguard, removing Personally Identifiable Information (PII), leaves surrounding tokens that can still reveal what was removed, and removing more of them destroys utility. Paraphrasing with a local language model preserves utility but gives no control over how much private information reaches the output. Differentially private inference (DPI) provides this control: the sensitivity of the paraphrase to the priva...
-  </details>
-
-- **2026-12-20** — Chi-Jen Wu, Yun-Chien Lin, Ying-Hsin Lu et al. — [A Graded Delegation Architecture for Agentic Commerce](http://arxiv.org/abs/2612.31368v1)
-  <details><summary>📄 Abstract</summary>
-  Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposure are described with one word, although the difference that matters lies in what the surrounding system will let the model commit. We derive an architecture for graded delegation. A deployment is located by three observable axes: decision authority, execution autonomy, and exception authority. The axes order deployments only partially, so two confi...
-  </details>
-
-- **2026-12-20** — Ali Al-Lawati, Md Toufikuzzaman, Minhua Lin et al. — [Stale Cache Weakens Live Safety Interventions](http://arxiv.org/abs/2612.32842v1)
-  <details><summary>📄 Abstract</summary>
-  When the backbone of LLM agents is updated, the existing cache becomes $\textit{stale}$, i.e. was computed by a model version with older weights. To recompute the cache from history with the new weights can be costly, especially in large multi-agent systems. Yet reusing existing cache may have implications on safety, which to our knowledge has not been systematically investigated. This work considers two potential safety risks: (R1) whether stale cache introduces emergent safety vulnerabilities,...
-  </details>
-
 
 ## 📊 统计 / Statistics
 
@@ -2631,25 +2631,25 @@
 | prompt-injection | 777 |
 | memory-poisoning | 62 |
 | tool-use-attack | 195 |
-| backdoor | 615 |
-| adversarial-attack | 714 |
-| privacy-leakage | 4919 |
+| backdoor | 616 |
+| adversarial-attack | 715 |
+| privacy-leakage | 4923 |
 | steganography | 108 |
-| misuse | 1485 |
-| red-teaming | 169 |
-| vulnerability | 4597 |
-| defense | 4661 |
-| alignment | 4308 |
-| robustness | 4711 |
-| watermark | 961 |
-| unlearning | 150 |
+| misuse | 1486 |
+| red-teaming | 170 |
+| vulnerability | 4600 |
+| defense | 4666 |
+| alignment | 4315 |
+| robustness | 4718 |
+| watermark | 964 |
+| unlearning | 151 |
 | agent-safety | 72 |
 | benchmark | 84 |
 | survey | 526 |
-| other | 13496 |
+| other | 13512 |
 
 ---
 
-📚 **全部 43390 篇论文**（2022 至今）请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/) 查看完整列表、搜索与筛选。
+📚 **全部 43440 篇论文**（2022 至今）请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/) 查看完整列表、搜索与筛选。
 
-*Generated by AgentGuard at 2026-12-23 04:30:54*
+*Generated by AgentGuard at 2026-12-23 12:59:35*
