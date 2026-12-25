@@ -5,7 +5,7 @@
 **Daily Tracking of LLM Agent Security Papers on arXiv**
 
 [![Auto Update](https://github.com/NY1024/AgentSafety-Papers/actions/workflows/daily-update.yml/badge.svg)](https://github.com/NY1024/AgentSafety-Papers/actions/workflows/daily-update.yml)
-[![Papers](https://img.shields.io/badge/Papers-43887-blue)](#)
+[![Papers](https://img.shields.io/badge/Papers-43893-blue)](#)
 [![License](https://img.shields.io/badge/License-MIT-green)](#)
 
 </div>
@@ -18,9 +18,9 @@
 
 *Automatically tracking the latest LLM Agent security papers on arXiv, updated daily with keyword-based classification.*
 
-**最近更新 / Last Updated**: 2026-12-25 04:20 ｜ **论文总数 / Total Papers**: 43887（近 30 天 / Recent 30 days: 5050）
+**最近更新 / Last Updated**: 2026-12-25 12:57 ｜ **论文总数 / Total Papers**: 43893（近 30 天 / Recent 30 days: 5056）
 
-🌐 **[GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)** — 查看全部 43887 篇论文（含摘要、分类筛选、搜索）/ View all 43887 papers with abstracts, filters & search
+🌐 **[GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)** — 查看全部 43893 篇论文（含摘要、分类筛选、搜索）/ View all 43893 papers with abstracts, filters & search
 
 ## 📑 分类导航 / Category Navigation
 
@@ -30,7 +30,7 @@
 - **[tool-use-attack](#-tool-use-attack)** — 工具使用攻击 / Tool-Use Attacks — 197
 - **[backdoor](#-backdoor)** — 后门与投毒攻击 / Backdoor & Poisoning Attacks — 621
 - **[adversarial-attack](#-adversarial-attack)** — 对抗攻击 / Adversarial Attacks — 717
-- **[privacy-leakage](#-privacy-leakage)** — 隐私泄露 / Privacy Leakage — 4951
+- **[privacy-leakage](#-privacy-leakage)** — 隐私泄露 / Privacy Leakage — 4952
 - **[steganography](#-steganography)** — 隐写与隐蔽通信 / Steganography & Covert Communication — 108
 - **[misuse](#-misuse)** — 滥用与误用 / Misuse & Abuse — 1500
 - **[red-teaming](#-red-teaming)** — 红队测试 / Red Teaming — 172
@@ -42,14 +42,14 @@
 - **[unlearning](#-unlearning)** — 机器遗忘 / Machine Unlearning — 152
 - **[agent-safety](#-agent-safety)** — Agent 安全框架 / Agent Safety Frameworks — 73
 - **[benchmark](#-benchmark)** — 安全评测与基准 / Safety Benchmarks & Evaluation — 84
-- **[survey](#-survey)** — 综述与系统化 / Surveys & Systematization — 529
-- **[other](#-other)** — 其他安全相关 / Other Security-Related — 13697
+- **[survey](#-survey)** — 综述与系统化 / Surveys & Systematization — 530
+- **[other](#-other)** — 其他安全相关 / Other Security-Related — 13701
 
 ## 📄 近期论文 / Recent Papers (Last 30 Days)
 
-> 仅展示最近 30 天中最新的 500 篇论文（含日期、作者、摘要）。近 30 天共 5050 篇，完整 43887 篇论文列表请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
+> 仅展示最近 30 天中最新的 500 篇论文（含日期、作者、摘要）。近 30 天共 5056 篇，完整 43893 篇论文列表请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
 
-> Showing the latest 500 of 5050 papers from the last 30 days (with date, authors & abstract). For the full list of 43887 papers, visit [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
+> Showing the latest 500 of 5056 papers from the last 30 days (with date, authors & abstract). For the full list of 43893 papers, visit [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
 
 ### 📂 jailbreak
 *越狱攻击 / Jailbreak Attacks* — 2 papers
@@ -182,7 +182,12 @@
 
 
 ### 📂 privacy-leakage
-*隐私泄露 / Privacy Leakage* — 33 papers
+*隐私泄露 / Privacy Leakage* — 34 papers
+
+- **2026-12-24** — Mika Littor, Aakanksha Naik, Eric Horvitz et al. — [At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases](http://arxiv.org/abs/2612.41423v1)
+  <details><summary>📄 Abstract</summary>
+  Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and aut...
+  </details>
 
 - **2026-12-24** — Ravi Venugopal — [Shrinking the Exposure Envelope: Headless Data Mediation for Agentic Access in the Post-Quantum Era](http://arxiv.org/abs/2612.41280v1)
   <details><summary>📄 Abstract</summary>
@@ -449,7 +454,7 @@
 
 
 ### 📂 vulnerability
-*漏洞与攻击面 / Vulnerabilities & Attack Surfaces* — 55 papers
+*漏洞与攻击面 / Vulnerabilities & Attack Surfaces* — 50 papers
 
 - **2026-12-24** — Mingzhi Zhang, Weijian Luo, Tianyang Hu et al. — [CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps](http://arxiv.org/abs/2612.41338v1)
   <details><summary>📄 Abstract</summary>
@@ -701,34 +706,9 @@
   Test-time adaptation (TTA) enables vision-language models such as CLIP to adapt to distribution shifts using unlabelled test images. Recent training-free adapters update their state after each image but are typically evaluated on i.i.d. streams, obtained by shuffling the test set. Test images need not arrive in a random order, and consecutive images can share a label, a property we call label persistence. To exploit this structure, we propose Persist, a lightweight Bayesian filter that models la...
   </details>
 
-- **2026-12-22** — Jiahao Zeng, Meng Zhang, Ming Tang et al. — [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](http://arxiv.org/abs/2612.37049v1)
-  <details><summary>📄 Abstract</summary>
-  Mobile agents have largely been developed and evaluated through GUI-only interaction, overlooking command-line interfaces (CLIs) that can improve execution efficiency and support operations beyond GUI actions. To bridge this gap, we introduce MobiCLI, a benchmark for evaluating CLI and hybrid GUI--CLI interaction on mobile devices. We identify five representative mobile scenarios where CLI capabilities are particularly useful: Batch Operations, File Management, Computational Tasks, Data Processi...
-  </details>
-
-- **2026-12-22** — Huaiguang Cai — [The Welfare-Stability Equilibrium: Escaping the Prisoner's Dilemma via Individual Subsidies](http://arxiv.org/abs/2612.37030v1)
-  <details><summary>📄 Abstract</summary>
-  In the Prisoner's Dilemma, rational agents converge to mutual defection even though cooperation benefits everyone. We introduce a new solution concept, the Welfare-Stability Equilibrium (WSE): a coordinator commits to a public rule that pays conditional subsidies to offset players' unilateral deviation gains. Under this rule, complying with any recommended or independently chosen strategy profile becomes each player's best response. A single parameter alpha >= 1, the empirically measured margina...
-  </details>
-
-- **2026-12-22** — Ranindya Paramitha, Michel Cukier, William Enck et al. — [S3C2 Summit 2026-02: Industry Secure Supply Chain Summit](http://arxiv.org/abs/2612.37007v1)
-  <details><summary>📄 Abstract</summary>
-  The software supply chain enables practitioners to engineer scalable software systems, yet it also presents attack vectors. The recent rise of Artificial Intelligence (AI) and Large Language Models (LLMs) has brought benefits for securing the software supply chain, but also poses security risks. At the same time, software supply chain attacks are not only becoming more frequent but also more sophisticated. These opportunities and challenges encouraged efforts to strengthen software supply chain ...
-  </details>
-
-- **2026-12-22** — Jürgen Schmidhuber, Yanning Dai, Yifan Xu et al. — [Bias-Optimal Neural Universal Search With Large Language Models](http://arxiv.org/abs/2612.37003v1)
-  <details><summary>📄 Abstract</summary>
-  Universal Search (US) is an asymptotically optimal search technique for all computational problems with quickly verifiable solutions [20]. Given some problem, the US-based Bias-Optimal Search [32] and the Optimal Ordered Problem Solver (OOPS) [33] start from a probability distribution over self-delimiting, possibly nonhalting programs that compute solution candidates. The runtime allocated to each program test is essentially the program's probability times the total search time so far. Previous ...
-  </details>
-
-- **2026-12-22** — Minjeong Kim, Sungyong Baik — [CoRE: Training-Free Failure Detection for Zero-Shot Vision-Language Models](http://arxiv.org/abs/2612.36964v1)
-  <details><summary>📄 Abstract</summary>
-  When vision-language models (VLMs) are deployed in safety-critical applications, only correctly classified predictions can be safely acted upon. However, existing research has largely addressed prediction reliability through two separate problems, where out-of-distribution (OOD) detection determines whether an input falls outside the predefined label space, whereas misclassification detection identifies incorrectly classified in-distribution (ID) inputs. A failure-detection framework is therefor...
-  </details>
-
 
 ### 📂 defense
-*防御与防护方法 / Defense & Protection Methods* — 52 papers
+*防御与防护方法 / Defense & Protection Methods* — 51 papers
 
 - **2026-12-24** — Duy Tran Thanh, Thien-Phuc Doan, Long Nguyen-Vu et al. — [Code-Site Threat Obligations: Telling Coding Agents What Is Hostile Where They Write](http://arxiv.org/abs/2612.40693v1)
   <details><summary>📄 Abstract</summary>
@@ -983,11 +963,6 @@
 - **2026-12-22** — Jing Peng, Lizheng Wang, Bowen Wang et al. — [TEA: Trusted Evaluation through Attestation for Verifiable Distributed Speech Model Benchmarking](http://arxiv.org/abs/2612.37299v1)
   <details><summary>📄 Abstract</summary>
   Speech model benchmarking includes model inference and result evaluation; fair comparison requires consistent constraints for both stages. Centralized execution provides strong control at substantial computation and integration cost; distributed execution scales more easily but generally lacks verifiable evidence that the prescribed benchmark procedure was followed. To address this gap, we introduce TEA, Trusted Evaluation through Attestation, a framework for verifiable distributed speech benchm...
-  </details>
-
-- **2026-12-22** — Xiaoyi Ji, Anders Blilie, Nita Mulliqi et al. — [Temporal stability limits of AI-based pathology: A longitudinal stress test of Gleason grading models](http://arxiv.org/abs/2612.36881v1)
-  <details><summary>📄 Abstract</summary>
-  While batch effects in different dimensions in digital pathology AI have been studied, temporal robustness, which is the ability of models to maintain stable performance as data characteristics change over time, remains largely unexplored. We investigated this issue through a controlled longitudinal stress test: a fixed set of 119 prostate core needle biopsy slides was repeatedly scanned on a Hamamatsu NanoZoomer S60 scanner every 14 days for one year, alongside a color calibration slide to asse...
   </details>
 
 
@@ -1612,7 +1587,12 @@
 
 
 ### 📂 survey
-*综述与系统化 / Surveys & Systematization* — 3 papers
+*综述与系统化 / Surveys & Systematization* — 4 papers
+
+- **2026-12-24** — Shengqiong Wu, Michael Ying Yang, Long Chen et al. — [Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions](http://arxiv.org/abs/2612.41457v1)
+  <details><summary>📄 Abstract</summary>
+  Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey exami...
+  </details>
 
 - **2026-12-24** — Adib Sakhawat, Syed Rifat Raiyan — [Ideomimicry: Language Models Adopt the Political Stance of What They Read and Whom They Talk To](http://arxiv.org/abs/2612.40735v1)
   <details><summary>📄 Abstract</summary>
@@ -1631,7 +1611,27 @@
 
 
 ### 📂 other
-*其他安全相关 / Other Security-Related* — 197 papers
+*其他安全相关 / Other Security-Related* — 201 papers
+
+- **2026-12-24** — Zhexuan Xu, Yuchen Yan, Zuojun Li et al. — [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](http://arxiv.org/abs/2612.41437v1)
+  <details><summary>📄 Abstract</summary>
+  Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone ...
+  </details>
+
+- **2026-12-24** — Sooyoung Kim, Nicolas Dickenmann, Sai Haneesh Allu et al. — [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies](http://arxiv.org/abs/2612.41434v1)
+  <details><summary>📄 Abstract</summary>
+  Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi use...
+  </details>
+
+- **2026-12-24** — Jonguk Cheon, Jeonghwa Heo, Seokjin Park et al. — [Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots](http://arxiv.org/abs/2612.41439v1)
+  <details><summary>📄 Abstract</summary>
+  Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and IMU observations, persistent instance identities, per-session 6DoF poses and complete meshes, and e...
+  </details>
+
+- **2026-12-24** — Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker et al. — [Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning](http://arxiv.org/abs/2612.41432v1)
+  <details><summary>📄 Abstract</summary>
+  Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, tr...
+  </details>
 
 - **2026-12-24** — Martin Diller, Sarah Alice Gaggl, Yujia Hu et al. — [Exploring Argumentative Knowledge in LLMs through Large-Scale Materialization](http://arxiv.org/abs/2612.41160v1)
   <details><summary>📄 Abstract</summary>
@@ -2629,7 +2629,7 @@
 | tool-use-attack | 197 |
 | backdoor | 621 |
 | adversarial-attack | 717 |
-| privacy-leakage | 4951 |
+| privacy-leakage | 4952 |
 | steganography | 108 |
 | misuse | 1500 |
 | red-teaming | 172 |
@@ -2641,11 +2641,11 @@
 | unlearning | 152 |
 | agent-safety | 73 |
 | benchmark | 84 |
-| survey | 529 |
-| other | 13697 |
+| survey | 530 |
+| other | 13701 |
 
 ---
 
-📚 **全部 43887 篇论文**（2022 至今）请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/) 查看完整列表、搜索与筛选。
+📚 **全部 43893 篇论文**（2022 至今）请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/) 查看完整列表、搜索与筛选。
 
-*Generated by AgentGuard at 2026-12-25 04:20:43*
+*Generated by AgentGuard at 2026-12-25 12:57:24*
