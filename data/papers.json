@@ -1,5 +1,149 @@
 [
   {
+    "arxiv_id": "2612.47153v1",
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "authors": [
+      "Niccolò Ronchetti"
+    ],
+    "abstract": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve defensive disruption. We run an exact local simulation of layer-sharded inference on two open-weight models (Ministral-3-8B and Qwen3-4B) and evaluate generated Python programs in an isolated unit-test sandbox. Our stealthy Trojan worker estimates the next token from its single layer's hidden state alone, then nudges activations strictly along directions typical of normal runs and within normal magnitude bounds. Our single-layer Trojan strategy succeeds at both evading statistical anomaly monitors and altering generated code. Aligning edits with normal activation directions drops per-token detection AUROC from near-perfect on random or norm-matched noise down to near-chance, avoiding rollback alarms so most tokens still flow through the Trojan worker. These stealthy edits alter generated Python programs on roughly half to over two-thirds of affected tasks and break working solutions, though aggregate pass@1 stays flat on compact 4B-8B models because breaking working programs is offset by flipping failing outputs into passing. Overall, single-layer monitor evasion with active output perturbation is achievable in layer-sharded swarms, leaving net functional sabotage to be tested on larger models or with coordinated multi-layer workers.",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "primary_category": "cs.LG",
+    "pdf_url": "https://arxiv.org/pdf/2612.47153v1",
+    "abs_url": "http://arxiv.org/abs/2612.47153v1",
+    "category": "backdoor",
+    "summary_zh": "",
+    "has_code": false,
+    "code_url": ""
+  },
+  {
+    "arxiv_id": "2612.47152v1",
+    "title": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
+    "authors": [
+      "Niloofar Mohamadi",
+      "Reshma Prasad",
+      "Alessandro Vacca",
+      "Stefano Maxenti",
+      "Salvatore D'Oro",
+      "Leonardo Bonati",
+      "Antonio Capone",
+      "Michele Polese",
+      "Tommaso Melodia"
+    ],
+    "abstract": "The AI-RAN paradigm envisions shared \\gpu infrastructure concurrently serving \\gls{ran} and \\gls{ai} workloads, unlocking new revenue streams and improving resource utilization. However, unregulated \\gpu sharing can compromise \\gls{ran} reliability, while strict partitioning wastes resources. To address this challenge, we present \\name, a full-stack resource management framework for AI-RAN that jointly addresses flexible workload placement and \\gpu resource allocation across heterogeneous edge clusters. \\name spans all three layers of the resource management stack: (i)~\\textit{orchestration}: a modular architecture supporting the end-to-end lifecycle of \\gls{ran} and \\gls{ai} workloads; (ii) ~\\textit{infrastructure sharing}: dynamic, fine-grained, isolation-aware workload multiplexing with a novel sharing mechanism for AI-RAN; and (iii)~\\textit{resource allocation}: a fast, near-optimal algorithm for energy-efficient placement. We validate \\name (i) experimentally, via a prototype on a multi-node \\gpu cluster integrated with a private 5G testbed with commercial \\glspl{ru} and smartphones; and (ii) at scale, through simulations. Experiments show that \\name's infrastructure sharing gives a co-located \\gls{llm} a $6.3\\times$ larger KV cache and sustains 64 concurrent inference users where baseline \\gls{mig} sharing saturates beyond 16, with a $4\\times$ larger context window, without degrading \\gls{ran} performance, while cutting power consumption by $28$--$44\\%$ relative to the \\texttt{MostAllocated} Kubernetes scheduler. At scale, \\name satisfies workload prioritization and isolation requirements by construction and reduces the number of active servers by $13$--$76\\%$ relative to an always-on deployment, depending on the load.",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "primary_category": "cs.DC",
+    "pdf_url": "https://arxiv.org/pdf/2612.47152v1",
+    "abs_url": "http://arxiv.org/abs/2612.47152v1",
+    "category": "defense",
+    "summary_zh": "",
+    "has_code": false,
+    "code_url": ""
+  },
+  {
+    "arxiv_id": "2612.47121v1",
+    "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+    "authors": [
+      "Akshit Srivastava",
+      "Pin-Yu Chen"
+    ],
+    "abstract": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding over 40x less latency. Within FIG, adding noise once to the shared statistics comes within 0.015 AUPRC of differentially privacy training (DP-SGD) at a strong privacy, in one round instead of about 1,200 training rounds.",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "primary_category": "cs.LG",
+    "pdf_url": "https://arxiv.org/pdf/2612.47121v1",
+    "abs_url": "http://arxiv.org/abs/2612.47121v1",
+    "category": "privacy-leakage",
+    "summary_zh": "",
+    "has_code": false,
+    "code_url": ""
+  },
+  {
+    "arxiv_id": "2612.47118v1",
+    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+    "authors": [
+      "Haowen Sun",
+      "Yiwei Zhang",
+      "Ruian Zeng",
+      "Yanran Zhang",
+      "Wenzhao Zheng",
+      "Jie Zhou",
+      "Yap-Peng Tan",
+      "Jiwen Lu"
+    ],
+    "abstract": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a sparse panorama and complete it to initialize the shared panoramic state. During joint generation, we propose PanoExchange Attention for bidirectional feature exchange based on geometry-guided token correspondences, allowing the perspective streams to contribute local evidence and retrieve evolving panoramic context. We further construct the PanoXAgent dataset through an agentic pipeline, pairing synchronized perspective and panoramic videos with camera poses, actions, and text annotations across three levels of camera motion. Quantitative and qualitative results demonstrate the effectiveness of PanoExchange in generating high-quality multi-agent videos with improved consistency in jointly visible regions.",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2612.47118v1",
+    "abs_url": "http://arxiv.org/abs/2612.47118v1",
+    "category": "alignment",
+    "summary_zh": "",
+    "has_code": false,
+    "code_url": ""
+  },
+  {
+    "arxiv_id": "2612.47103v1",
+    "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+    "authors": [
+      "Yu Geng",
+      "Li Liu",
+      "William K. Cheung"
+    ],
+    "abstract": "Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate that both approaches improve ADE detection while maintaining or improving model efficiency. Our findings suggest that integrating external knowledge and using LLMs for data augmentation can significantly improve both the accuracy and the memory efficiency of ADE extraction.",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "primary_category": "cs.CL",
+    "pdf_url": "https://arxiv.org/pdf/2612.47103v1",
+    "abs_url": "http://arxiv.org/abs/2612.47103v1",
+    "category": "defense",
+    "summary_zh": "",
+    "has_code": false,
+    "code_url": ""
+  },
+  {
+    "arxiv_id": "2612.47157v1",
+    "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+    "authors": [
+      "Deepti Gupta",
+      "Lulu Xie",
+      "Akshay Mhatre",
+      "Noujoud Nader",
+      "Lavanya Elluria",
+      "Jia Zou"
+    ],
+    "abstract": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text encoding. Both pipelines use frozen encoders and federated training of lightweight classification heads, keeping patient data local. Experiments under subject-wise client partitions demonstrate that joint vision-language representations consistently outperform independent unimodal features across federated settings. FedAvg achieves the best performance with LLaVA-Med (98.53% micro F1, 97.63% macro F1, and 98.68% AUROC), while SCAFFOLD achieves the best baseline performance (94.15% micro F1, 90.20% macro F1, and 89.26% AUROC). These findings demonstrate the effectiveness of domain-specific joint vision-language representations for privacy-conscious, report-informed federated multilabel thoracic disease classification.",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "primary_category": "cs.LG",
+    "pdf_url": "https://arxiv.org/pdf/2612.47157v1",
+    "abs_url": "http://arxiv.org/abs/2612.47157v1",
+    "category": "privacy-leakage",
+    "summary_zh": "",
+    "has_code": false,
+    "code_url": ""
+  },
+  {
+    "arxiv_id": "2612.47109v1",
+    "title": "Subsidized Fair Division with Market Values",
+    "authors": [
+      "Keshav Ranjan",
+      "Mohammad Azharuddin Sanpui",
+      "Prajakta Nimbhorkar"
+    ],
+    "abstract": "Simultaneously fair allocations when agents have subjective valuations, as well as each good has a separate market value, identical across all agents, have been studied by Barman, Ebadian, Latifian, and Shah (AAAI 2025). We introduce monetary payments (i.e. subsidies) into their model and call it the \\emph{subsidized fair division with market values (SFDM)} problem, where the goal is to get a simultaneously envy-free allocation by offering monetary payments, referred to as an {\\em envy-freeable} allocation. We show that an envy-freeable allocation always exists and can be computed in polynomial time in the SFDM model. When the instance consists of two agents or subjective bivalued goods, we show that the instance always admits a {\\em simultaneous EF1} allocation, which is also envy-freeable. We also show that such an allocation may not exist for three agents. We further consider envy-freeable allocations in the cases of unit market values, and binary market values. When the market values are replaced by agents' subjective values, we show that an envy-freeable allocation may not exist in the resulting {\\em multi-dimensional valuations} setting. Thus, our work establishes tight conditions under which multi-dimensional envy-freeness can be achieved through monetary payments. We also consider the notion of proportionality under market values and monetary payments.",
+    "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "primary_category": "cs.GT",
+    "pdf_url": "https://arxiv.org/pdf/2612.47109v1",
+    "abs_url": "http://arxiv.org/abs/2612.47109v1",
+    "category": "other",
+    "summary_zh": "",
+    "has_code": false,
+    "code_url": ""
+  },
+  {
     "arxiv_id": "2612.47078v1",
     "title": "Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation",
     "authors": [

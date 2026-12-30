@@ -5,7 +5,7 @@
 **Daily Tracking of LLM Agent Security Papers on arXiv**
 
 [![Auto Update](https://github.com/NY1024/AgentSafety-Papers/actions/workflows/daily-update.yml/badge.svg)](https://github.com/NY1024/AgentSafety-Papers/actions/workflows/daily-update.yml)
-[![Papers](https://img.shields.io/badge/Papers-44343-blue)](#)
+[![Papers](https://img.shields.io/badge/Papers-44350-blue)](#)
 [![License](https://img.shields.io/badge/License-MIT-green)](#)
 
 </div>
@@ -18,9 +18,9 @@
 
 *Automatically tracking the latest LLM Agent security papers on arXiv, updated daily with keyword-based classification.*
 
-**最近更新 / Last Updated**: 2026-12-30 04:46 ｜ **论文总数 / Total Papers**: 44343（近 30 天 / Recent 30 days: 5094）
+**最近更新 / Last Updated**: 2026-12-30 13:32 ｜ **论文总数 / Total Papers**: 44350（近 30 天 / Recent 30 days: 5101）
 
-🌐 **[GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)** — 查看全部 44343 篇论文（含摘要、分类筛选、搜索）/ View all 44343 papers with abstracts, filters & search
+🌐 **[GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)** — 查看全部 44350 篇论文（含摘要、分类筛选、搜索）/ View all 44350 papers with abstracts, filters & search
 
 ## 📑 分类导航 / Category Navigation
 
@@ -28,28 +28,28 @@
 - **[prompt-injection](#-prompt-injection)** — 提示注入攻击 / Prompt Injection Attacks — 794
 - **[memory-poisoning](#-memory-poisoning)** — 记忆投毒与篡改 / Memory Poisoning & Tampering — 63
 - **[tool-use-attack](#-tool-use-attack)** — 工具使用攻击 / Tool-Use Attacks — 197
-- **[backdoor](#-backdoor)** — 后门与投毒攻击 / Backdoor & Poisoning Attacks — 624
+- **[backdoor](#-backdoor)** — 后门与投毒攻击 / Backdoor & Poisoning Attacks — 625
 - **[adversarial-attack](#-adversarial-attack)** — 对抗攻击 / Adversarial Attacks — 720
-- **[privacy-leakage](#-privacy-leakage)** — 隐私泄露 / Privacy Leakage — 4973
+- **[privacy-leakage](#-privacy-leakage)** — 隐私泄露 / Privacy Leakage — 4975
 - **[steganography](#-steganography)** — 隐写与隐蔽通信 / Steganography & Covert Communication — 111
 - **[misuse](#-misuse)** — 滥用与误用 / Misuse & Abuse — 1517
 - **[red-teaming](#-red-teaming)** — 红队测试 / Red Teaming — 175
 - **[vulnerability](#-vulnerability)** — 漏洞与攻击面 / Vulnerabilities & Attack Surfaces — 4685
-- **[defense](#-defense)** — 防御与防护方法 / Defense & Protection Methods — 4756
-- **[alignment](#-alignment)** — 对齐与安全约束 / Alignment & Safety Constraints — 4412
+- **[defense](#-defense)** — 防御与防护方法 / Defense & Protection Methods — 4758
+- **[alignment](#-alignment)** — 对齐与安全约束 / Alignment & Safety Constraints — 4413
 - **[robustness](#-robustness)** — 鲁棒性与可靠性 / Robustness & Reliability — 4794
 - **[watermark](#-watermark)** — 水印与溯源 / Watermarking & Provenance — 994
 - **[unlearning](#-unlearning)** — 机器遗忘 / Machine Unlearning — 156
 - **[agent-safety](#-agent-safety)** — Agent 安全框架 / Agent Safety Frameworks — 74
 - **[benchmark](#-benchmark)** — 安全评测与基准 / Safety Benchmarks & Evaluation — 86
 - **[survey](#-survey)** — 综述与系统化 / Surveys & Systematization — 535
-- **[other](#-other)** — 其他安全相关 / Other Security-Related — 13893
+- **[other](#-other)** — 其他安全相关 / Other Security-Related — 13894
 
 ## 📄 近期论文 / Recent Papers (Last 30 Days)
 
-> 仅展示最近 30 天中最新的 500 篇论文（含日期、作者、摘要）。近 30 天共 5094 篇，完整 44343 篇论文列表请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
+> 仅展示最近 30 天中最新的 500 篇论文（含日期、作者、摘要）。近 30 天共 5101 篇，完整 44350 篇论文列表请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
 
-> Showing the latest 500 of 5094 papers from the last 30 days (with date, authors & abstract). For the full list of 44343 papers, visit [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
+> Showing the latest 500 of 5101 papers from the last 30 days (with date, authors & abstract). For the full list of 44350 papers, visit [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/)
 
 ### 📂 jailbreak
 *越狱攻击 / Jailbreak Attacks* — 3 papers
@@ -149,7 +149,12 @@
 
 
 ### 📂 backdoor
-*后门与投毒攻击 / Backdoor & Poisoning Attacks* — 3 papers
+*后门与投毒攻击 / Backdoor & Poisoning Attacks* — 4 papers
+
+- **2026-12-29** — Niccolò Ronchetti — [Trojan Workers in Decentralized LLM Inference](http://arxiv.org/abs/2612.47153v1)
+  <details><summary>📄 Abstract</summary>
+  Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve de...
+  </details>
 
 - **2026-12-28** — Yanli Jiang, Changsheng Lu, Siyu Xia — [TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory](http://arxiv.org/abs/2612.45072v1)
   <details><summary>📄 Abstract</summary>
@@ -187,7 +192,17 @@
 
 
 ### 📂 privacy-leakage
-*隐私泄露 / Privacy Leakage* — 25 papers
+*隐私泄露 / Privacy Leakage* — 27 papers
+
+- **2026-12-29** — Akshit Srivastava, Pin-Yu Chen — [Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models](http://arxiv.org/abs/2612.47121v1)
+  <details><summary>📄 Abstract</summary>
+  Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small...
+  </details>
+
+- **2026-12-29** — Deepti Gupta, Lulu Xie, Akshay Mhatre et al. — [Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med](http://arxiv.org/abs/2612.47157v1)
+  <details><summary>📄 Abstract</summary>
+  Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, Fe...
+  </details>
 
 - **2026-12-29** — Siddhant Ujjain, Vaibhav Kagathara, Pooja Singh et al. — [ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping](http://arxiv.org/abs/2612.46307v1)
   <details><summary>📄 Abstract</summary>
@@ -448,7 +463,7 @@
 
 
 ### 📂 vulnerability
-*漏洞与攻击面 / Vulnerabilities & Attack Surfaces* — 57 papers
+*漏洞与攻击面 / Vulnerabilities & Attack Surfaces* — 55 papers
 
 - **2026-12-29** — Dario Garigliotti, Bjarte Johansen, Jakob Vigerust Kallestad et al. — [Shall be machined: A Framework for Reliable Generative AI over Industrial Governance Documentation](http://arxiv.org/abs/2612.47078v1)
   <details><summary>📄 Abstract</summary>
@@ -725,19 +740,19 @@
   Quadratic models have explained many phenomena in deep learning optimization, motivating us to exploit quadratic theory to design better optimization algorithms. Surprisingly, several natural prescriptions derived from quadratic intuition fail to deliver their expected benefits in LLM pretraining. These failures motivate us to investigate the limits of quadratic intuition in large-step optimization. We identify four striking phenomena: (i) the learning rate multiplied by the maximal Hessian eige...
   </details>
 
-- **2026-12-24** — Youhuizi Li, Jiapeng Zhou, Yuyu Yin et al. — [Closing the Quantization Gap at Runtime: Online Error Compensation and Dynamic Precision for MoE Speculative Decoding](http://arxiv.org/abs/2612.40254v1)
-  <details><summary>📄 Abstract</summary>
-  Quantized self-speculative decoding accelerates Mixture-of-Experts (MoE) language models by drafting with low-bit routed experts and verifying in parallel with full-precision weights, yet low-bit quantization sharply degrades mean accepted length $E[τ]$. Through a layer- and component-level diagnostic study on Granite-3.1-3B-A800M-Instruct, we show that after sharing target KV caches, roughly 90% of the remaining acceptance gap comes from numerical expert output error rather than routing mismatc...
-  </details>
-
-- **2026-12-24** — Xiajie Zhang, Safinah Ali, Dena Phillips Henry et al. — [Rethinking Conversational Child-Agent Interaction Through the Lens of Conversational Agency](http://arxiv.org/abs/2612.40137v1)
-  <details><summary>📄 Abstract</summary>
-  Children are increasingly exposed to conversational agents (CAs) in their everyday lives, from smart toys and voice assistants to social robots. These agents are often powered by AI models designed to support general-purpose conversational capabilities, such as responsiveness and rapid turn-taking, without explicit consideration of children's communicative and developmental needs. Although these models may improve the fluency of multi-turn conversations in child-agent interaction (CAI), conversa...
-  </details>
-
 
 ### 📂 defense
 *防御与防护方法 / Defense & Protection Methods* — 50 papers
+
+- **2026-12-29** — Niloofar Mohamadi, Reshma Prasad, Alessandro Vacca et al. — [ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration](http://arxiv.org/abs/2612.47152v1)
+  <details><summary>📄 Abstract</summary>
+  The AI-RAN paradigm envisions shared \gpu infrastructure concurrently serving \gls{ran} and \gls{ai} workloads, unlocking new revenue streams and improving resource utilization. However, unregulated \gpu sharing can compromise \gls{ran} reliability, while strict partitioning wastes resources. To address this challenge, we present \name, a full-stack resource management framework for AI-RAN that jointly addresses flexible workload placement and \gpu resource allocation across heterogeneous edge c...
+  </details>
+
+- **2026-12-29** — Yu Geng, Li Liu, William K. Cheung — [Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models](http://arxiv.org/abs/2612.47103v1)
+  <details><summary>📄 Abstract</summary>
+  Adverse drug events (ADEs) pose a significant challenge to patient safety and call for advanced methods to identify and extract them from clinical notes. We investigate two innovative approaches to improving ADE extraction. The first uses biomedical knowledge graphs to guide model training through embedding space mapping. The second uses GPT to augment the training data and thereby distill knowledge from a large language model (LLM). Extensive experiments on the 2018 n2c2 dataset demonstrate tha...
+  </details>
 
 - **2026-12-29** — Darpan Aswal — [Rethinking Evaluation Awareness in LLMs: What are we Measuring?](http://arxiv.org/abs/2612.47083v1)
   <details><summary>📄 Abstract</summary>
@@ -979,19 +994,14 @@
   Deep Reinforcement Learning (DRL) plays a crucial role in Artificial Intelligence (AI) and has made remarkable advances in solving sequential decision-making problems. Robustness is essential for DRL agents in defending against environmental or adversarial noise that causes misleading signals. Certified robustness represents a more powerful method, as it offers a theoretical guarantee that ensures reliability across all possible perturbations within a predefined bound, while empirical methods pr...
   </details>
 
-- **2026-12-24** — Fatemeh Dehrouyeh, Li Yang, Abdallah Shami — [LLM-Assisted Resource-Aware Online AutoML for IoT Intrusion Detection](http://arxiv.org/abs/2612.40143v1)
-  <details><summary>📄 Abstract</summary>
-  IoT intrusion detection systems (IDS) must detect evolving attacks in real time while operating under strict latency and memory constraints at edge nodes and gateways. Online learning supports incremental model updating for streaming traffic, but designing an effective resource-aware online intrusion detection workflow still requires substantial expert effort, including feature selection, model selection, hyperparameter optimization, and multi-objective evaluation. This paper proposes an LLM-ass...
-  </details>
-
-- **2026-12-24** — Pedro R. A. S. Bassi, Szymon Płotka, Wenxuan Li et al. — [Disease Foundation](http://arxiv.org/abs/2612.41372v1)
-  <details><summary>📄 Abstract</summary>
-  Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine-grained disease detection and localization, two core tasks of clinical imaging. We introduce Diseas...
-  </details>
-
 
 ### 📂 alignment
 *对齐与安全约束 / Alignment & Safety Constraints* — 56 papers
+
+- **2026-12-29** — Haowen Sun, Yiwei Zhang, Ruian Zeng et al. — [PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State](http://arxiv.org/abs/2612.47118v1)
+  <details><summary>📄 Abstract</summary>
+  Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all vie...
+  </details>
 
 - **2026-12-29** — Zida Liang, Wencai Ye, Wenjin Wu et al. — [Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture](http://arxiv.org/abs/2612.47086v1)
   <details><summary>📄 Abstract</summary>
@@ -1266,11 +1276,6 @@
 - **2026-12-24** — Langqi Yang, Tianhang Zheng, Yuhan Li et al. — [Are Images Necessary for Visual Safety Alignment?](http://arxiv.org/abs/2612.40825v1)
   <details><summary>📄 Abstract</summary>
   Visual safety alignment for vision-language models (VLMs) typically relies on safety training images. Text-only training, by contrast, is widely assumed to transfer poorly to visual inputs without extra mechanisms to bridge the modality gap between vision and text. Here we present two findings that motivate us to rethink this assumption. First, we find that text specifies safety-relevant conditions more reliably than images. As safety rules evolve, a textual description can be updated precisely ...
-  </details>
-
-- **2026-12-24** — Om Govind Jha, Manoj Bamniya, Ayon Borthakur — [Discriminative Flow Matching: A Teacher-Guided Feature Regularize](http://arxiv.org/abs/2612.41405v1)
-  <details><summary>📄 Abstract</summary>
-  We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM), pairing a strongly augmented student representation with a weakly augmented exponential-moving-average (EMA) teacher representation. A conditional vector field is trained along linear interpolations between the two representations, while a sample-dependent scalar gate scales the predicted residual ...
   </details>
 
 
@@ -1619,7 +1624,12 @@
 
 
 ### 📂 other
-*其他安全相关 / Other Security-Related* — 201 papers
+*其他安全相关 / Other Security-Related* — 200 papers
+
+- **2026-12-29** — Keshav Ranjan, Mohammad Azharuddin Sanpui, Prajakta Nimbhorkar — [Subsidized Fair Division with Market Values](http://arxiv.org/abs/2612.47109v1)
+  <details><summary>📄 Abstract</summary>
+  Simultaneously fair allocations when agents have subjective valuations, as well as each good has a separate market value, identical across all agents, have been studied by Barman, Ebadian, Latifian, and Shah (AAAI 2025). We introduce monetary payments (i.e. subsidies) into their model and call it the \emph{subsidized fair division with market values (SFDM)} problem, where the goal is to get a simultaneously envy-free allocation by offering monetary payments, referred to as an {\em envy-freeable}...
+  </details>
 
 - **2026-12-29** — Nikolaos Komianos, Pranadarth Prakash — [Deterministic Addresses Constrain Reads, Not Ordinary Writes: Deletion Boundaries in Conditional-Memory Language Models](http://arxiv.org/abs/2612.46491v1)
   <details><summary>📄 Abstract</summary>
@@ -2616,16 +2626,6 @@
   Particle simulations combine continuous dynamics, discrete random events and a field made by the particles. Automatic differentiation holds each event at its sampled outcome; replacing events by expectations changes the model. In the proposed first-order reverse-mode estimator each particle carries a phantom with one event inverted, and a coupling term, a zero-valued density added before the field computation, carries the events' effect on other particles; the estimator's cost does not grow with...
   </details>
 
-- **2026-12-24** — Kellen Tan Cheng, Anna Lisa Gentile, Chad DeLuca — [Enhancing LLM Factuality for Structured Data](http://arxiv.org/abs/2612.40200v1)
-  <details><summary>📄 Abstract</summary>
-  Large language models (LLMs) are typically optimized to process and output high-quality unstructured text, demonstrating remarkable capabilities in a variety of natural language tasks. In many settings, ranging from general knowledge to specialized/proprietary domains, structured data is a key method to inject knowledge into LLMs. Improving the factuality of contemporary LLMs in these scenarios remains an open challenge, given their propensity to hallucinate or generate incorrect responses. In t...
-  </details>
-
-- **2026-12-24** — Tyler Morris, Carter Whitworth, Jennifer Martindale-Adams et al. — [DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support](http://arxiv.org/abs/2612.41344v1)
-  <details><summary>📄 Abstract</summary>
-  Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to unders...
-  </details>
-
 
 ## 📊 统计 / Statistics
 
@@ -2635,25 +2635,25 @@
 | prompt-injection | 794 |
 | memory-poisoning | 63 |
 | tool-use-attack | 197 |
-| backdoor | 624 |
+| backdoor | 625 |
 | adversarial-attack | 720 |
-| privacy-leakage | 4973 |
+| privacy-leakage | 4975 |
 | steganography | 111 |
 | misuse | 1517 |
 | red-teaming | 175 |
 | vulnerability | 4685 |
-| defense | 4756 |
-| alignment | 4412 |
+| defense | 4758 |
+| alignment | 4413 |
 | robustness | 4794 |
 | watermark | 994 |
 | unlearning | 156 |
 | agent-safety | 74 |
 | benchmark | 86 |
 | survey | 535 |
-| other | 13893 |
+| other | 13894 |
 
 ---
 
-📚 **全部 44343 篇论文**（2022 至今）请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/) 查看完整列表、搜索与筛选。
+📚 **全部 44350 篇论文**（2022 至今）请访问 [GitHub Pages](https://ny1024.github.io/AgentSafety-Papers/) 查看完整列表、搜索与筛选。
 
-*Generated by AgentGuard at 2026-12-30 04:46:12*
+*Generated by AgentGuard at 2026-12-30 13:32:42*
